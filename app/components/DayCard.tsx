@@ -19,6 +19,7 @@ export default function DayCard({ day }: { day: Day }) {
   const [open, setOpen] = useState(false);
   const dayDate = dateForDay(day.number);
   const dateLabel = formatTripDate(dayDate);
+  const [weekday, dayOfMonth, month] = dateLabel.split(" ");
 
   return (
     <article className="day-card" data-open={open}>
@@ -35,12 +36,13 @@ export default function DayCard({ day }: { day: Day }) {
         }}
         aria-expanded={open}
       >
-        <div className="day-number">
-          <span className="day-number-label">Día</span>
-          <span className="day-number-value">{day.number}</span>
-          <span className="day-date">{dateLabel}</span>
+        <div className="day-number" aria-label={dateLabel}>
+          <span className="day-number-label">{weekday}</span>
+          <span className="day-number-value">{dayOfMonth}</span>
+          <span className="day-date">{month}</span>
         </div>
         <div className="day-info">
+          <div className="day-trip-number">Día {day.number}</div>
           <h3 className="day-title">{day.title}</h3>
           <p className="day-narrative">{day.narrative}</p>
         </div>
