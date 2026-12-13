@@ -56,8 +56,8 @@ export const budgets: CountryBudget[] = [
       },
       {
         label: "Hospedaje Londres (7 noches, hoteles 3-3.5★ centro)",
-        amount: 1339,
-        detail: "Tarifa con cancelación gratis (Booking, 13 dic 2026): hub by Premier Inn Marylebone $1,339 ($1,029 sin reembolso). Más barato: hub Earl's Court–West Brompton $1,075. Más espacio: President Hotel $1,516. Los hub tienen cuartos chicos (~11 m²).",
+        amount: 1075,
+        detail: "Tarifa con cancelación gratis (Booking, 13 dic 2026): hub by Premier Inn Earl's Court–West Brompton $1,075 ($878 sin reembolso). Zona 2, cuartos chicos (~11 m²).",
       },
       {
         label: "Transporte en Londres con contactless (2 personas)",
@@ -66,8 +66,8 @@ export const budgets: CountryBudget[] = [
       },
       {
         label: "Transporte día 8 (Windsor, Kew y Heathrow)",
-        amount: 90,
-        detail: "2 personas: Paddington → Windsor & Eton Central + Windsor & Eton Riverside → Richmond (~£30), Kew → centro (~£7) y Elizabeth line a Heathrow (~£31). Con Piccadilly line a Heathrow ahorran ~£19, pero tarda más.",
+        amount: 65,
+        detail: "2 personas: Paddington → Windsor & Eton Central + Windsor & Eton Riverside → Richmond (~£30), Kew → hotel (~£7) y Piccadilly line de Earl's Court a Heathrow (~£12).",
       },
       {
         label: "Tour día Wiltshire (Stonehenge + Bath + Castle Combe)",
@@ -111,8 +111,8 @@ export const budgets: CountryBudget[] = [
     items: [
       {
         label: "Hospedaje (9 noches, hoteles 3-3.5★)",
-        amount: 1881,
-        detail: "Tarifas con cancelación gratis (Booking, 13 dic 2026): Premier Inn Dublin Gloucester St 8-11 may $590, Menlo Park Galway 11-13 $456, Station Lodge Sligo 13-14 $106, Causeway Hotel 14-15 $336 con desayuno, Moxy Belfast 15-16 $270, Premier Inn Dublin Airport 16-17 $123. Más barato en Galway: Balcony House $324.",
+        amount: 1749,
+        detail: "Tarifas con cancelación gratis (Booking, 13 dic 2026): Premier Inn Dublin Gloucester St 8-11 may $590, Balcony House Galway 11-13 $324 con estacionamiento, Station Lodge Sligo 13-14 $106, Causeway Hotel 14-15 $336 con desayuno, Moxy Belfast 15-16 $270, Premier Inn Dublin Airport 16-17 $123.",
       },
       {
         label: "Renta de coche automático (7 días, 10-17 may)",

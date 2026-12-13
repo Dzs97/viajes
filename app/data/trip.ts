@@ -44,21 +44,21 @@ export const trip: Country[] = [
         title: "Llegada a Londres + Soho evening",
         narrative:
           "Llegada desde CDMX (AM 7, ~10.5h). Tarde-noche light: drop maletas, caminata por Piccadilly Circus y Covent Garden, cena casual cerca del hotel.",
-        sleep: "Londres · hub by Premier Inn Marylebone",
+        sleep: "Londres · hub by Premier Inn Earl's Court–West Brompton",
         locations: [
           {
             name: "Heathrow Airport (LHR)",
             lat: 51.47,
             lng: -0.4543,
             time: "4:00 PM",
-            notes: "Vuelo AM 7: sale de CDMX vie 30 abr 10:30 PM, llega a LHR Terminal 3 sáb 1 may 4:00 PM. Migración + ETA ~45 min. Al centro: Piccadilly line (~50 min, ~£5.90) o Elizabeth line (~30 min, ~£15.50). Pagar directo con tarjeta o celular contactless, siempre el mismo y uno por persona: no hace falta Oyster ni Travelcard.",
+            notes: "Vuelo AM 7: sale de CDMX vie 30 abr 10:30 PM, llega a LHR Terminal 3 sáb 1 may 4:00 PM. Migración + ETA ~45 min. Al hotel: Piccadilly line directa a Earl's Court (~45 min, ~£5.90) y 1 estación en District line a West Brompton. Pagar directo con tarjeta o celular contactless, siempre el mismo y uno por persona: no hace falta Oyster ni Travelcard.",
           },
           {
             name: "Hotel: hub by Premier Inn",
-            lat: 51.5193,
-            lng: -0.166,
+            lat: 51.4868,
+            lng: -0.1969,
             time: "6:30 PM",
-            notes: "Drop maletas. hub by Premier Inn Marylebone, Old Marylebone Road NW1 5DZ: $1,339 las 7 noches con cancelación gratis. Cuartos chicos, zona 1. Más barato: hub Earl's Court–West Brompton ($1,075). Check-in 1 may, check-out 8 may.",
+            notes: "Drop maletas. hub by Premier Inn Earl's Court–West Brompton, 11-15 Lillie Road SW6 1TX: $1,075 las 7 noches con cancelación gratis. Cuartos chicos, zona 2. Metro West Brompton (District line). Check-in 1 may, check-out 8 may.",
           },
           {
             name: "Piccadilly Circus",
@@ -485,14 +485,14 @@ export const trip: Country[] = [
             lng: -0.124,
             time: "5:00 PM",
             duration: "15 min",
-            notes: "District line Kew → centro (~45 min), recoger maletas de la consigna del hotel y seguir a Paddington. Si el hotel está en Bayswater/Paddington, este paso es casi de camino.",
+            notes: "District line Kew → Earl's Court → West Brompton (~30 min), recoger maletas de la consigna del hotel y volver a Earl's Court (1 estación).",
           },
           {
             name: "Heathrow Airport (LHR)",
             lat: 51.47,
             lng: -0.4543,
             time: "6:15 PM",
-            notes: "Elizabeth line o Heathrow Express desde Paddington (15-30 min). Vuelo recomendado: Aer Lingus 8:10 PM → DUB 9:30 PM (~$102 pp, Terminal 2). Hay salidas 7:40 y 9:10 PM si se mueve el plan.",
+            notes: "Piccadilly line directa desde Earl's Court (~45 min). Vuelo recomendado: Aer Lingus 8:10 PM → DUB 9:30 PM (~$102 pp, Terminal 2). Hay salidas 7:40 y 9:10 PM si se mueve el plan.",
           },
           {
             name: "Dublin Airport (DUB)",
@@ -605,7 +605,7 @@ export const trip: Country[] = [
         title: "Dublín → Galway vía Connemara",
         narrative:
           "Cruzas Irlanda de este a oeste. Connemara es el highlight visual del día.",
-        sleep: "Galway · Menlo Park Hotel (2 noches)",
+        sleep: "Galway · Balcony House (2 noches)",
         locations: [
           {
             name: "Salida de Dublín",
