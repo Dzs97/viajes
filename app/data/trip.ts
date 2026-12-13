@@ -1049,7 +1049,7 @@ export const trip: Country[] = [
         title: "Glenfinnan + Eilean Donan + Skye",
         narrative:
           "Día épico: viaducto del Hogwarts Express, castillo más fotografiado de Escocia, llegada a Skye y hike al Old Man of Storr con la luz de la tarde (el sol se pone 9:48 PM).",
-        sleep: "Portree (Isle of Skye)",
+        sleep: "Portree · Pink House Skye",
         locations: [
           {
             name: "Glenfinnan Viaduct",
@@ -1068,12 +1068,12 @@ export const trip: Country[] = [
             notes: "Castillo más fotografiado de Escocia, en una isla rocosa. Lunch en café al cruzar el puente. £13/persona, solo en taquilla; abre 9:30 AM-6 PM (última entrada 5 PM). ~1h50 desde Glenfinnan.",
           },
           {
-            name: "Portree (check-in hotel)",
-            lat: 57.4127,
-            lng: -6.1959,
+            name: "Portree (check-in Pink House Skye)",
+            lat: 57.4113,
+            lng: -6.1912,
             time: "3:45 PM",
             duration: "30 min",
-            notes: "Pueblo principal de Skye. Casas de colores en el puerto. Reservar hotel YA: en dic 2026 ya estaba ocupado el 95% en Booking.",
+            notes: "Pueblo principal de Skye. Casas de colores en el puerto. Hotel: Pink House Skye, en el puerto. Se entra con código (sin recepción). Estacionar en los públicos cercanos: gratis de 6 PM a 8 AM.",
           },
           {
             name: "Fairy Glen (Uig)",

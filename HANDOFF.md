@@ -87,7 +87,7 @@
 
 **Urgencia alta (próximas semanas):** ver `/reservas` fase "Reservar ya"
 - [x] Vuelos internacionales comprados (ida 30 abr, regreso 23 may)
-- [ ] Hoteles con cancelación gratis (Portree primero: 95% ocupado en dic 2026; luego Causeway Hotel) + coches automáticos
+- [ ] Hoteles con cancelación gratis (Causeway Hotel primero). Portree: Pink House Skye elegido, no reembolsable, falta reservar + coches automáticos
 - [ ] Renovar pasaportes si vencen antes de dic 2027
 - [ ] Comprar Adidas Terrex Skychaser GTX + calceta merino (romperlos con 15-20h antes del viaje)
 

@@ -147,7 +147,7 @@ export const budgets: CountryBudget[] = [
       {
         label: "Hospedaje (6 noches, hoteles 3-3.5★)",
         amount: 1370,
-        detail: "Booking (13 dic 2026): Edimburgo 17-20 may Four Points Flex by Sheraton $650 (1 km del centro) o Tynecastle Park Hotel $593 (2.6 km, 9.1), Fort William Barra's Loft $194 (Alltonside $149), Portree ~$271 (Pink House 7.9, Greenacres 7.3; 95% del pueblo ya ocupado), Moxy Edinburgh Airport $256 con impuestos (a pie de la terminal).",
+        detail: "Booking (13 dic 2026): Edimburgo 17-20 may Four Points Flex by Sheraton $650 (1 km del centro) o Tynecastle Park Hotel $593 (2.6 km, 9.1), Fort William Barra's Loft $194 (Alltonside $149), Portree Pink House Skye $271 (elegido; no reembolsable), Moxy Edinburgh Airport $256 con impuestos (a pie de la terminal).",
       },
       {
         label: "Coche rentado (3 días)",
@@ -157,7 +157,7 @@ export const budgets: CountryBudget[] = [
       {
         label: "Gasolina + parking",
         amount: 120,
-        detail: "~1,000 km de ruta. Diesel ~£1.65/L. Sin parking nocturno en Edimburgo (coche se recoge el día 20). Parking gratis en hotel Fort William y Portree.",
+        detail: "~1,000 km de ruta. Diesel ~£1.65/L. Sin parking nocturno en Edimburgo (coche se recoge el día 20). Pink House (Portree) no tiene parking: los públicos cercanos son gratis de 6 PM a 8 AM.",
       },
       {
         label: "Transporte público (tram + buses)",
