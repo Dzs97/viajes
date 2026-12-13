@@ -44,21 +44,21 @@ export const trip: Country[] = [
         title: "Llegada a Londres + Soho evening",
         narrative:
           "Llegada desde CDMX (AM 7, ~10.5h). Tarde-noche light: drop maletas, caminata por Piccadilly Circus y Covent Garden, cena casual cerca del hotel.",
-        sleep: "Londres · hub by Premier Inn (Marylebone o Farringdon)",
+        sleep: "Londres · hub by Premier Inn Marylebone",
         locations: [
           {
             name: "Heathrow Airport (LHR)",
             lat: 51.47,
             lng: -0.4543,
             time: "4:00 PM",
-            notes: "Vuelo AM 7: sale de CDMX vie 30 abr 10:30 PM, llega a LHR sáb 1 may 4:00 PM. Migración + ETA ~45 min. Al centro: Piccadilly line (~50 min, ~£5.90) o Elizabeth line (~30 min, ~£15.50). Pagar directo con tarjeta o celular contactless, siempre el mismo y uno por persona: no hace falta Oyster ni Travelcard.",
+            notes: "Vuelo AM 7: sale de CDMX vie 30 abr 10:30 PM, llega a LHR Terminal 3 sáb 1 may 4:00 PM. Migración + ETA ~45 min. Al centro: Piccadilly line (~50 min, ~£5.90) o Elizabeth line (~30 min, ~£15.50). Pagar directo con tarjeta o celular contactless, siempre el mismo y uno por persona: no hace falta Oyster ni Travelcard.",
           },
           {
             name: "Hotel: hub by Premier Inn",
-            lat: 51.5305,
-            lng: -0.124,
+            lat: 51.5193,
+            lng: -0.166,
             time: "6:30 PM",
-            notes: "Drop maletas (pin aproximado: ajustarlo al reservar). hub by Premier Inn Marylebone (~$1,029 los 7 noches, dic 2026): cuartos chicos pero zona 1 y bien conectado. Más barato: hub Earl's Court–West Brompton (~$878). Más espacio: President Hotel (~$1,289).",
+            notes: "Drop maletas. hub by Premier Inn Marylebone, Old Marylebone Road NW1 5DZ: $1,339 las 7 noches con cancelación gratis. Cuartos chicos, zona 1. Más barato: hub Earl's Court–West Brompton ($1,075). Check-in 1 may, check-out 8 may.",
           },
           {
             name: "Piccadilly Circus",
@@ -540,7 +540,7 @@ export const trip: Country[] = [
             lng: -6.2595,
             time: "3:30 PM",
             duration: "1.5h",
-            notes: "Bus de los 60s con té y pasteles (hasta €59.50/persona, ~75 min). Sale de St Stephen's Green North (parada de bus 790): llegar 15 min antes, no esperan a nadie. Confirmar los horarios de domingo en vintageteatrips.ie antes de fijar la hora.",
+            notes: "Bus de los 60s con té y pasteles (hasta €59.50/persona, ~75 min). Sale de St Stephen's Green North (parada de bus 790): llegar 15 min antes, no esperan a nadie. En fin de semana hay salida a las 3:30 PM según guías; confirmarla al reservar en vintageteatrips.ie.",
           },
           {
             name: "Temple Bar District",
@@ -839,7 +839,7 @@ export const trip: Country[] = [
             lng: -6.1647,
             time: "10:00 AM",
             duration: "3h",
-            notes: "Castillo medieval con jardines y tour guiado, más el pueblo costero con marina y cafés. A 15 min del aeropuerto. Abre 9:30 AM-5:30 PM. Verificar precio y horario del tour en malahidecastleandgardens.ie. Lunch en Malahide antes de devolver el coche.",
+            notes: "Castillo medieval con jardines y tour guiado, más el pueblo costero con marina y cafés. A 15 min del aeropuerto. Abre 9:30 AM-5:30 PM. Tour guiado ~€17/persona: confirmar en malahidecastleandgardens.ie. Lunch en Malahide antes de devolver el coche.",
           },
           {
             name: "Dublin Airport",
@@ -853,7 +853,7 @@ export const trip: Country[] = [
             lat: 55.9505,
             lng: -3.368,
             time: "7:50 PM",
-            notes: "Tram al centro (~35 min) o Airlink 100 bus. Check-in en el hotel (Four Points Flex o Tynecastle Park) y cena ligera.",
+            notes: "Tram al centro (~35 min) o Airlink 100 bus. Check-in en el hotel (Tynecastle Park o Four Points Flex) y cena ligera.",
           },
         ],
       },
@@ -880,7 +880,7 @@ export const trip: Country[] = [
             lng: -3.1929,
             time: "10:30 AM",
             duration: "30 min",
-            notes: "Monumento gótico victoriano en Princes Street. Opcional subir 287 escalones para vista panorámica.",
+            notes: "Monumento gótico victoriano en Princes Street. Opcional subir 287 escalones (~£9, solo con tarjeta, se compra ahí). Abre ~10 AM-5 PM y cierra a mediodía (~12:30-1:45).",
           },
           {
             name: "Waterstones Cafe (West End)",
@@ -896,7 +896,7 @@ export const trip: Country[] = [
             lng: -3.1954,
             time: "11:45 AM",
             duration: "15 min",
-            notes: "Foto del arco icónico del Mound desde el patio interior con vista al castillo.",
+            notes: "Foto del arco icónico del Mound desde el patio interior con vista al castillo. La Asamblea General es del 21 al 25 de mayo, así que el 18 no debería afectar; si el patio está cerrado, la fachada se ve desde la calle.",
           },
           {
             name: "Edinburgh Castle",
