@@ -7,7 +7,7 @@
 
 ## TL;DR del proyecto
 
-**My Travel** — PWA de itinerario de viaje 23 días por Inglaterra, Irlanda y Escocia (1 – 23 may 2027). 2 personas, salida desde CDMX. Presupuesto total ~$15,070 USD / $283,015 MXN (hoteles económicos 8+, coches y vuelos internos con precios reales de nov 2026) (tipo de cambio 23 oct 2026).
+**My Travel** — PWA de itinerario de viaje 23 días por Inglaterra, Irlanda y Escocia (1 – 23 may 2027). 2 personas, salida desde CDMX. Presupuesto total ~$14,584 USD / $290,357 MXN (hoteles económicos 8+, coches y vuelos internos con precios reales de nov 2026) (tipo de cambio 23 oct 2026).
 
 - **Repo:** https://github.com/Dzs97/viajes
 - **Producción:** https://viajes-eight.vercel.app
@@ -52,9 +52,9 @@
 
 ### Coche
 - **Inglaterra**: sin coche excepto medio día para Seven Sisters (día 7, ~$115)
-- **Irlanda**: coche 8 días (día 10-17), $720 renta + $280 gasolina
-- **Escocia**: coche 3 días (día 21-23) para Highlands+Skye, $240 renta + $120 gasolina
-- Resto: transporte público (Travelcard Londres, tren para transiciones)
+- **Irlanda**: coche 7 días (día 10-17), ~$520 renta + $275 gasolina
+- **Escocia**: coche 3 días (día 20-22) para Highlands+Skye, $250 renta + $120 gasolina
+- Resto: transporte público (contactless en Londres, tren para transiciones)
 
 ### Hoteles
 - Nivel 3-3.5★ centro (no lujo, bien ubicados)
@@ -86,21 +86,19 @@
 ## Pendientes reales del owner (acciones que él debe hacer)
 
 **Urgencia alta (próximas semanas):** ver `/reservas` fase "Reservar ya"
-- [ ] Comprar vuelos multi-city MEX→LHR 30 abr / EDI→MEX 24 may (Buen Fin nov 2026)
-- [ ] Hoteles con cancelación gratis (Portree primero) + coches automáticos
+- [x] Vuelos internacionales comprados (ida 30 abr, regreso 23 may)
+- [ ] Hoteles con cancelación gratis (Portree primero: 95% ocupado en dic 2026; luego Causeway Hotel) + coches automáticos
 - [ ] Renovar pasaportes si vencen antes de dic 2027
 - [ ] Comprar Adidas Terrex Skychaser GTX + calceta merino (romperlos con 15-20h antes del viaje)
 
 **Urgencia media (meses antes del viaje):**
 - [ ] Reservar The Witchery Edimburgo (~2 meses antes, lista de espera)
-- [ ] Reservar hotel Portree en Isle of Skye (2-3 meses antes, se llenan)
-- [ ] Reservar Palace of Holyroodhouse (2-3 semanas antes)
 - [ ] Reservar Windsor Castle + Kew Gardens entradas
 - [ ] Comprar seguro de viaje internacional (~$150 los 2)
 
 **Urgencia baja (1-2 semanas antes):**
-- [ ] Tramitar ETA UK (£10/persona, obligatorio para mexicanos)
-- [ ] Recoger IDP (permiso internacional conducir) en SCT
+- [ ] Tramitar ETA UK (£20/persona, obligatorio para mexicanos)
+- [ ] Recoger IDP (permiso internacional conducir) en ANA o AMA
 - [ ] Configurar eSIM Airalo antes de salir
 
 ---

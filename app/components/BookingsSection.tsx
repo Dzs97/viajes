@@ -19,7 +19,7 @@ const countryFlags: Record<string, string> = {
 };
 
 function formatUSD(amount: number): string {
-  return `$${amount.toLocaleString("en-US")} USD`;
+  return `$${Math.round(amount).toLocaleString("en-US")} USD`;
 }
 
 function formatMXN(amount: number): string {
@@ -100,7 +100,7 @@ export default function BookingsSection() {
       })}
 
       <p className="budget-disclaimer">
-        Precios investigados en oct 2026 (los de 2027 pueden subir 3-8%). &quot;Precio oficial&quot; = tomado del
+        Precios revisados en dic 2026 (los de 2027 pueden subir 3-8%). &quot;Precio oficial&quot; = tomado del
         sitio del lugar; &quot;estimado&quot; = de agencias o reseñas, confirmar al reservar. Los links de hoteles
         y vuelos ya llevan las fechas del viaje. Para marcar algo como reservado, cambia su{" "}
         <code>status</code> en <code>app/data/bookings.ts</code>.

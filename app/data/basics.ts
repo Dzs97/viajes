@@ -98,7 +98,7 @@ export const basics: BasicItem[] = [
     status: "pendiente",
     forUser: "ambos",
     notes:
-      "~$190/persona × 2 en EE.UU. (en Liverpool MX $3,999). Comprar en Black Friday (27 nov) o en REI/Backcountry. Garantía Ironclad de Patagonia. Es algo rígida y no tiene bolsillo de pecho. Probarla en la regadera antes del viaje.",
+      "~$190/persona × 2 en EE.UU. (en Liverpool MX $3,999). Comprar en REI/Backcountry. Garantía Ironclad de Patagonia. Es algo rígida y no tiene bolsillo de pecho. Probarla en la regadera antes del viaje.",
     url: "https://www.patagonia.com/search/?q=torrentshell%203l%20jacket",
   },
   {
@@ -120,7 +120,7 @@ export const basics: BasicItem[] = [
     priceUSD: 170,
     status: "pendiente",
     forUser: "ambos",
-    notes: "~$80-90/persona × 2 (en Black Friday suele bajar). Si prefieren algo que abrigue mojado: Patagonia Nano Puff (~$229) o un fleece ligero.",
+    notes: "~$80-90/persona × 2. Si prefieren algo que abrigue mojado: Patagonia Nano Puff (~$229) o un fleece ligero.",
   },
   {
     name: "Torrentshell 3L Rain Pants",
@@ -220,10 +220,10 @@ export const basics: BasicItem[] = [
     category: "documentos",
     description:
       "Obligatoria para mexicanos (cubre Inglaterra, Escocia e Irlanda del Norte; Irlanda no la pide). £20/persona desde abr 2026 (antes £16), válida 2 años. Tramitar online 1-2 meses antes del viaje.",
-    priceUSD: 53,
+    priceUSD: 52,
     status: "pendiente",
     forUser: "ambos",
-    notes: "£20×2 ≈ $53. Tramitar en gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta. Verificar requisitos actualizados unos meses antes del viaje.",
+    notes: "£20×2 ≈ $52. Tramitar en gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta. Verificar requisitos actualizados unos meses antes del viaje.",
     url: "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta",
   },
   {
@@ -243,10 +243,10 @@ export const basics: BasicItem[] = [
     category: "documentos",
     description:
       "Para rentar coche en Inglaterra (día 7), Irlanda y Escocia. Licencia mexicana vigente + IDP (Permiso Internacional de Conducir). Como la licencia está en español, varias rentadoras lo piden.",
-    priceUSD: 30,
+    priceUSD: 50,
     status: "pendiente",
     forUser: "Diego",
-    notes: "En México solo lo expiden la ANA (Asociación Nacional Automovilística) y la AMA (Asociación Mexicana Automovilística); se entrega el mismo día. Requiere licencia vigente con al menos 1 año de antigüedad. Confirmar tarifa con la asociación. Vigencia 1 año. Si Mariana también va a manejar, ella necesita el suyo.",
+    notes: "En México solo lo expiden la ANA (Asociación Nacional Automovilística) y la AMA (Asociación Mexicana Automovilística); se entrega el mismo día. Requiere licencia y pasaporte con al menos 1 año de vigencia. Cuesta ~$870-1,000 MXN según terceros: confirmar tarifa con la asociación. Vigencia 1 año. Si Mariana también va a manejar, ella necesita el suyo.",
   },
   {
     name: "Copias digitales de todo en la nube",

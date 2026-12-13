@@ -77,31 +77,31 @@ Estas variables tienen overrides en `[data-theme="dark"]`. Si añades colores nu
 - Día 3 lun 3 may (bank holiday): Westminster + West End (Abbey, Buckingham, National Gallery, Sherlock Holmes Pub, opcional teatro)
 - Día 4 mar 4 may: DAY TRIP Wiltshire (Stonehenge + Bath + Castle Combe, tour organizado)
 - Día 5 mié 5 may: City + South Bank en línea este→oeste (Tower, Leadenhall, Reflection Garden, St Paul's, Tate Modern, Shakespeare's Globe, Borough Market)
-- Día 6 jue 6 may: Greenwich (Painted Hall + Queen's House + National Maritime Museum + mirador de Greenwich Park; el Royal Observatory está cerrado por obras hasta verano 2027) + Hampstead (Hill Garden Pergola + Holly Village)
+- Día 6 jue 6 may: Greenwich (Painted Hall + Queen's House + National Maritime Museum + mirador de Greenwich Park; el Royal Observatory está cerrado por obras: patio hasta verano 2027, resto hasta 2028) + Hampstead (Hill Garden Pergola + Holly Village)
 - Día 7 vie 7 may: DAY TRIP Seven Sisters (acantilados East Sussex con coche rentado medio día desde East Croydon)
-- Transporte: 7-Day Travelcard zonas 1-6 todo Londres. Coche rentado solo el día 7 (medio día).
+- Transporte: contactless en todo Londres (cap zonas 1-2; más barato que la Travelcard). Coche rentado solo el día 7 (medio día).
 
 ### Irlanda (completo - 10 días, días 8-17)
 - Día 8 sáb 8 may: TRANSICIÓN — Mañana Windsor Castle + Tarde Kew Gardens (tren directo Windsor→Richmond) + recoger maletas + vuelo nocturno LHR→DUB
 - Días 9-17: Dublín → Galway → Cliffs of Moher → Sligo → Belfast → vuelo a Edimburgo la tarde del día 17 (primera noche en Edimburgo)
-- Coche rentado del día 10 al día 17 (8 días)
+- Coche rentado del día 10 al día 17 (7 días de renta, aeropuerto DUB)
 - Todos los datos en `app/data/trip.ts` con coordenadas reales y notas
 
 ### Escocia (completo - 6 días, días 18-23)
 - Días 18-23: Edimburgo (18-19) → Glencoe → Fort William (20) → Skye (21) → Loch Ness → hotel aeropuerto EDI (22) → vuelo vía París (23)
 - Coche rentado del día 20 al día 22 (3 días), se devuelve la tarde del 22. Duddingston se fusionó en el día 19; Craigmillar Castle se quitó por el día perdido.
-- Lugares principales: Edinburgh Castle, Royal Mile, Holyroodhouse, Duddingston cluster, Craigmillar Castle, Glencoe, Glenfinnan Viaduct, Eilean Donan, Isle of Skye (Old Man of Storr, Fairy Glen), Plodda Falls, Loch Ness, Inverness
+- Lugares principales: Edinburgh Castle, Royal Mile, National Museum of Scotland, Duddingston cluster, Glencoe, Glenfinnan Viaduct, Eilean Donan, Isle of Skye (Old Man of Storr, Fairy Glen), Plodda Falls, Loch Ness, Inverness
 - Día 23 = solo vuelo de regreso desde EDI (AF 1887 5:40 AM). Escala de ~6h en CDG: escapada a París opcional.
-- Lounge 33 es un listening lounge de vinilos en Leith (no en Old Town); coordenadas aproximadas, verificar dirección. Islander = 6 Sibbald Walk (taller de bolsa Harris Tweed).
+- Palace of Holyroodhouse se quitó: cerrado 18-26 may 2027 (rct.uk). El día 21 no salir de Glenfinnan antes de que pase el Jacobite (~10:45-11:10). Lounge 33 = 373-375 Leith Walk, EH6 8SE (no en Old Town). Islander = 6 Sibbald Walk (taller de bolsa Harris Tweed).
 
 ## Presupuesto (estado actual)
 
 Configurado para **2 personas, nivel cómodo, salida desde México**. Todos los montos están en USD en `budget.ts` y se convierten dinámicamente con `exchangeRates`. Soporta MXN, USD, EUR, GBP.
 
-Tipos de cambio del 23 oct 2026 (BCE, frankfurter.dev). Actualizar antes de reservar si pasa mucho tiempo:
-- 1 USD ≈ 18.78 MXN
-- 1 USD ≈ 0.89 EUR
-- 1 USD ≈ 0.75 GBP
+Tipos de cambio del 11 dic 2026 (BCE, frankfurter.dev). Actualizar antes de reservar si pasa mucho tiempo:
+- 1 USD ≈ 19.91 MXN
+- 1 USD ≈ 0.924 EUR
+- 1 USD ≈ 0.772 GBP
 
 ## Cómo trabajar con este proyecto
 
@@ -132,7 +132,7 @@ Edita `app/data/trip.ts`. Busca la sección del país correspondiente, añade un
 
 ### Para marcar una reserva
 
-Edita `app/data/bookings.ts` y cambia `status` a `"reservado"` o `"pagado"` (y si aplica también en `budget.ts`). Los precios ahí fueron investigados en oct 2026; `priceSource` dice si es oficial o estimado.
+Edita `app/data/bookings.ts` y cambia `status` a `"reservado"` o `"pagado"` (y si aplica también en `budget.ts`). Los precios ahí fueron revisados en dic 2026; `priceSource` dice si es oficial o estimado.
 
 ### Para agregar/cambiar costos
 
