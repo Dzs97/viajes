@@ -44,7 +44,7 @@ export const trip: Country[] = [
         title: "Llegada a Londres + Soho evening",
         narrative:
           "Llegada desde CDMX (AM 7, ~10.5h). Tarde-noche light: drop maletas, caminata por Piccadilly Circus y Covent Garden, cena casual cerca del hotel.",
-        sleep: "Londres · hub by Premier Inn Earl's Court–West Brompton",
+        sleep: "Londres · ibis London Earls Court",
         locations: [
           {
             name: "Heathrow Airport (LHR)",
@@ -54,11 +54,11 @@ export const trip: Country[] = [
             notes: "Vuelo AM 7: sale de CDMX vie 30 abr 10:30 PM, llega a LHR Terminal 3 sáb 1 may 4:00 PM. Migración + ETA ~45 min. Al hotel: Piccadilly line directa a Earl's Court (~45 min, ~£5.90) y 1 estación en District line a West Brompton. Pagar directo con tarjeta o celular contactless, siempre el mismo y uno por persona: no hace falta Oyster ni Travelcard.",
           },
           {
-            name: "Hotel: hub by Premier Inn",
-            lat: 51.4868,
-            lng: -0.1969,
+            name: "Hotel: ibis London Earls Court",
+            lat: 51.4859,
+            lng: -0.1992,
             time: "6:30 PM",
-            notes: "Drop maletas. hub by Premier Inn Earl's Court–West Brompton, 11-15 Lillie Road SW6 1TX: $1,075 las 7 noches con cancelación gratis. Cuartos chicos, zona 2. Metro West Brompton (District line). Check-in 1 may, check-out 8 may.",
+            notes: "PAGADO. 47 Lillie Road, SW6 1UD, tel. +44 20 7610 0880. Check-in desde las 3 PM, 7 noches (check-out 8 may antes de las 12 PM). Llevar la tarjeta con la que se pagó. Metro West Brompton (District line).",
           },
           {
             name: "Piccadilly Circus",

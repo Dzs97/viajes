@@ -55,9 +55,10 @@ export const budgets: CountryBudget[] = [
         detail: "COMPRADO. Ida: AM 7 CDMX → LHR, vie 30 abr 10:30 PM → sáb 1 may 4:00 PM. Regreso: AF 1887 EDI → CDG dom 23 may 5:40 AM → 8:45 AM, AM 6 CDG → CDMX 2:55 PM → 7:10 PM. Pagado: $52,114 MXN los 2 (≈ $2,618 USD al tipo de cambio del 11 dic 2026).",
       },
       {
-        label: "Hospedaje Londres (7 noches, hoteles 3-3.5★ centro)",
-        amount: 1075,
-        detail: "Tarifa con cancelación gratis (Booking, 13 dic 2026): hub by Premier Inn Earl's Court–West Brompton $1,075 ($878 sin reembolso). Zona 2, cuartos chicos (~11 m²).",
+        label: "Hospedaje Londres (7 noches, ibis Earls Court)",
+        amount: 852,
+        detail: "PAGADO, no reembolsable: ibis London Earls Court, 1-8 may. £657.49 + 8,000 puntos ALL (precio total £791.10, impuestos incluidos, sin desayuno).",
+        status: "pagado",
       },
       {
         label: "Transporte en Londres con contactless (2 personas)",
