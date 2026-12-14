@@ -225,7 +225,7 @@ export const bookings: Booking[] = [
     notes: "Google Flights (13 dic 2026): Aer Lingus LHR 8:10 PM → DUB 9:30 PM ~$102; también 7:40 y 9:10 PM. La tarifa básica no incluye maleta documentada (~$35 c/u, confirmar). Desde LHR, no STN/LGW.",
   },
   {
-    name: "Vuelo Londres → Dublín · opción 6:15 AM (BA 824)",
+    name: "Vuelo Londres → Dublín · opción 5:55 PM (BA 834)",
     category: "vuelo",
     countryId: "irlanda",
     day: "Día 8 · sáb 8 may",
@@ -233,10 +233,10 @@ export const bookings: Booking[] = [
     price: "Ver precio en Skyscanner",
     totalUSD: 0, // alternativa al vuelo de arriba: no sumar dos veces
     priceSource: "estimado",
-    url: "https://www.skyscanner.com.mx/transporte/vuelos/lhr/dub/270508/itinerary/H4sIAAAAAAAA_-Py5fLm4uLisDQ1NTM1MDUQArPNzI1NjSyluDle8wuwSnAosGnwK8E57BoaWmy6xkYmFgZGUNqK2cLIxIHRiwEA_G9IEU8AAAA=?adultsv2=2&cabinclass=economy&childrenv2=&ref=home&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false&fare-attributes=checked-bag",
+    url: "https://www.skyscanner.com.mx/transporte/vuelos/lhr/dub/270508/itinerary/H4sIAAAAAAAA_-Py5fLm4uLisDQ1NTM1MDUQArPNzI1NjSyluDle8wuwSnAoCGqYK8E5whqSWmy6xkYmFgZGUNqK2cLYxIHRiwEArrMC508AAAA=?adultsv2=2&cabinclass=economy&childrenv2=&ref=home&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false&fare-attributes=checked-bag",
     linkLabel: "Skyscanner",
     notes:
-      "Alternativa, comprar solo uno de los dos. LHR 6:15 AM → DUB 7:40 AM, 2 adultos, búsqueda con maleta documentada. OJO: con este vuelo no da tiempo de Windsor ni Kew el día 8.",
+      "Alternativa, comprar solo uno de los dos. LHR 5:55 PM → DUB 7:25 PM, 2 adultos, búsqueda con maleta documentada. OJO: hay que salir de Kew ~2:30 PM (1 hora de visita en vez de 2.5) para estar en Heathrow ~4:15 PM.",
   },
   {
     name: "Vuelo Dublín → Edimburgo",
