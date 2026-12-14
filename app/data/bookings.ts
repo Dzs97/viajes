@@ -225,6 +225,20 @@ export const bookings: Booking[] = [
     notes: "Google Flights (13 dic 2026): Aer Lingus LHR 8:10 PM → DUB 9:30 PM ~$102; también 7:40 y 9:10 PM. La tarifa básica no incluye maleta documentada (~$35 c/u, confirmar). Desde LHR, no STN/LGW.",
   },
   {
+    name: "Vuelo Londres → Dublín · opción 6:15 AM (BA 824)",
+    category: "vuelo",
+    countryId: "irlanda",
+    day: "Día 8 · sáb 8 may",
+    phase: "invierno",
+    price: "Ver precio en Skyscanner",
+    totalUSD: 0, // alternativa al vuelo de arriba: no sumar dos veces
+    priceSource: "estimado",
+    url: "https://www.skyscanner.com.mx/transporte/vuelos/lhr/dub/270508/itinerary/H4sIAAAAAAAA_-Py5fLm4uLisDQ1NTM1MDUQArPNzI1NjSyluDle8wuwSnAosGnwK8E57BoaWmy6xkYmFgZGUNqK2cLIxIHRiwEA_G9IEU8AAAA=?adultsv2=2&cabinclass=economy&childrenv2=&ref=home&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false&fare-attributes=checked-bag",
+    linkLabel: "Skyscanner",
+    notes:
+      "Alternativa, comprar solo uno de los dos. LHR 6:15 AM → DUB 7:40 AM, 2 adultos, búsqueda con maleta documentada. OJO: con este vuelo no da tiempo de Windsor ni Kew el día 8.",
+  },
+  {
     name: "Vuelo Dublín → Edimburgo",
     category: "vuelo",
     countryId: "escocia",
