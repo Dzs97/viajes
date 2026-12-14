@@ -88,8 +88,8 @@ export const budgets: CountryBudget[] = [
       },
       {
         label: "Entradas atracciones pagadas",
-        amount: 435,
-        detail: "Precios oficiales dic 2026: Westminster Abbey £32×2=$83, Tower of London £38×2=$98, St Paul's Cathedral £27×2=$70, Shakespeare's Globe tour ~£27×2=$70, Painted Hall Greenwich £19×2=$49, Kew Gardens £25×2=$65. Varios sitios aún no publican precios 2027. El Royal Observatory está cerrado por obras. Reservar online para evitar colas. GRATIS: British Museum, National Gallery, Tate Modern, Sir John Soane's Museum, Sky Garden (reservar), Columbia Road Flower Market (dom), Queen's House y National Maritime Museum (Greenwich), St James's Park, Hill Garden Pergola, Holly Village, Cambio de Guardia Buckingham.",
+        amount: 295,
+        detail: "Precios oficiales dic 2026: Westminster Abbey £32×2=$83, Tower of London £38×2=$98, Painted Hall Greenwich £19×2=$49, Kew Gardens £25×2=$65. Varios sitios aún no publican precios 2027. El Royal Observatory está cerrado por obras. Reservar online para evitar colas. GRATIS: British Museum, National Gallery, Tate Modern, Sir John Soane's Museum, Sky Garden (reservar), Columbia Road Flower Market (dom), Queen's House y National Maritime Museum (Greenwich), St James's Park, Hill Garden Pergola, Holly Village, Cambio de Guardia Buckingham.",
       },
       {
         label: "Comida y bebidas (7 días)",
@@ -133,8 +133,8 @@ export const budgets: CountryBudget[] = [
       },
       {
         label: "Actividades y entradas",
-        amount: 537,
-        detail: "Precios dic 2026: Book of Kells (€25×2), Cliffs of Moher online antes de las 11 AM (€9×2), Giant's Causeway (desde £15×2), Dunluce Castle (£6×2), Titanic Belfast (£24.95×2), Vintage Tea Trips (€59.50×2), Powerscourt Waterfall (€8×2), Newgrange + Knowth (€18×2), Black Cab Tour (~£30×2), Kylemore Abbey (€18×2, opcional). Malahide Castle (~€17×2). No incluye Guinness Storehouse (opcional, desde €26).",
+        amount: 293,
+        detail: "Precios dic 2026: Book of Kells (€25×2), Cliffs of Moher online antes de las 11 AM (€9×2), Giant's Causeway (desde £15×2), Dunluce Castle (£6×2), Titanic Belfast (£24.95×2), Powerscourt Waterfall (€8×2), Newgrange + Knowth (€18×2), Kylemore Abbey (€18×2, opcional). No incluye Guinness Storehouse (opcional, desde €26).",
       },
       {
         label: "Vuelo Dublín → Edimburgo",
@@ -173,8 +173,8 @@ export const budgets: CountryBudget[] = [
       },
       {
         label: "Actividades y entradas",
-        amount: 385,
-        detail: "Precios dic 2026: Edinburgh Castle (£23.50×2), Islander workshop bolsa Harris Tweed (£70-125 c/u, ~£85×2), Museum of Magic (£7.50×2), Eilean Donan Castle (£13×2), Urquhart Castle/Loch Ness (£14×2), Old Man of Storr parking (£6), Glenfinnan parking (£5). Gratis: National Museum of Scotland, Portrait Gallery, Plodda Falls y Tron Kirk. Holyroodhouse se quitó: cierra del 18 al 26 de mayo de 2027.",
+        amount: 129,
+        detail: "Precios dic 2026: Edinburgh Castle (£23.50×2), Museum of Magic (£7.50×2), Eilean Donan Castle (£13×2), Old Man of Storr parking (£6), Glenfinnan parking (£5). No incluye lo que compren en Islander. Gratis: National Museum of Scotland, Portrait Gallery, Plodda Falls y Tron Kirk. Holyroodhouse se quitó: cierra del 18 al 26 de mayo de 2027.",
       },
     ],
   },

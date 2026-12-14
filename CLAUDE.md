@@ -73,7 +73,7 @@ Estas variables tienen overrides en `[data-theme="dark"]`. Si añades colores nu
 - Día 1 sáb 1 may: Llegada + Piccadilly + Covent Garden evening
 - Día 2 dom 2 may: SUNDAY CLUSTER (Columbia Road Flower Market + Brick Lane Vintage Market + Soane's Museum + British Museum + Sky Garden sunset). El Barbican Conservatory cerró por restauración hasta 2030.
 - Día 3 lun 3 may (bank holiday): Westminster + West End (Buckingham con Cambio de Guardia, Abbey 12:30 PM, National Gallery, Sherlock Holmes Pub, opcional teatro)
-- Día 4 mar 4 may: City + South Bank en línea este→oeste (Tower, Leadenhall, Reflection Garden, St Paul's, Tate Modern, Shakespeare's Globe, Borough Market)
+- Día 4 mar 4 may: City + South Bank en línea este→oeste (Tower, Leadenhall, Reflection Garden, Tate Modern, Borough Market)
 - Día 5 mié 5 may: DAY TRIP tour RESERVADO (Stonehenge + Bath + Stratford-upon-Avon; sale 7:45 AM de Victoria Coach Station; no para en Castle Combe)
 - Día 6 jue 6 may: Greenwich (Painted Hall + Queen's House + National Maritime Museum + mirador de Greenwich Park; el Royal Observatory está cerrado por obras: patio hasta verano 2027, resto hasta 2028) + Hampstead (Hill Garden Pergola + Holly Village)
 - Día 7 vie 7 may: DAY TRIP Seven Sisters (acantilados East Sussex en tren West Brompton ↔ Seaford + bus 12X; boletos a la venta desde ~mediados de feb 2027)
@@ -90,7 +90,7 @@ Estas variables tienen overrides en `[data-theme="dark"]`. Si añades colores nu
 - Coche rentado del día 20 al día 22 (3 días), se devuelve la tarde del 22. Duddingston se fusionó en el día 19; Craigmillar Castle se quitó por el día perdido.
 - Lugares principales: Edinburgh Castle, Royal Mile, National Museum of Scotland, Duddingston cluster, Glencoe, Glenfinnan Viaduct, Eilean Donan, Isle of Skye (Old Man of Storr, Fairy Glen), Plodda Falls, Loch Ness, Inverness
 - Día 23 = solo vuelo de regreso desde EDI (AF 1887 5:40 AM). Escala de ~6h en CDG: escapada a París opcional.
-- Palace of Holyroodhouse se quitó: cerrado 18-26 may 2027 (rct.uk). El día 21 no salir de Glenfinnan antes de que pase el Jacobite (~10:45-11:10). Lounge 33 = 373-375 Leith Walk, EH6 8SE (no en Old Town). Islander = 6 Sibbald Walk (taller de bolsa Harris Tweed).
+- Palace of Holyroodhouse se quitó: cerrado 18-26 may 2027 (rct.uk). El día 21 no salir de Glenfinnan antes de que pase el Jacobite (~10:45-11:10). Lounge 33 = 373-375 Leith Walk, EH6 8SE (no en Old Town). Islander = tienda imperdible del día 19, 95 West Bow (sin taller). Quitados por Diego (dic 2026): St Paul's, Shakespeare's Globe, Vintage Tea Trips, Malahide Castle, Black Cab Tour, Urquhart Castle.
 
 ## Presupuesto (estado actual)
 
