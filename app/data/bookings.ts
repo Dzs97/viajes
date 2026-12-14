@@ -45,7 +45,7 @@ export const bookingPhases: { id: BookingPhase; title: string; when: string; des
     id: "invierno",
     title: "Invierno",
     when: "ene – feb 2027",
-    description: "Vuelos cortos dentro de Europa, trámites y seguro.",
+    description: "Vuelos cortos dentro de Europa y trámites.",
   },
   {
     id: "primavera",
@@ -268,19 +268,6 @@ export const bookings: Booking[] = [
     linkLabel: "gov.uk",
     notes: "Obligatoria para mexicanos. Válida 2 años. Usar SOLO gov.uk o la app oficial UK ETA: hay sitios que cobran de más.",
   },
-  {
-    name: "Seguro de viaje",
-    category: "tramite",
-    countryId: "general",
-    phase: "invierno",
-    price: "~$75 pp",
-    totalUSD: 150,
-    priceSource: "estimado",
-    url: "https://www.assistcard.com/mx",
-    linkLabel: "Assist Card",
-    notes: "Revisar primero si la tarjeta de crédito con la que se pagan los vuelos ya incluye seguro de viaje y de renta de auto.",
-  },
-
   // ============ PRIMAVERA ============
   {
     name: "The Witchery by the Castle",

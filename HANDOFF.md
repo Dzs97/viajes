@@ -95,7 +95,7 @@
 **Urgencia media (meses antes del viaje):**
 - [ ] Reservar The Witchery Edimburgo (~2 meses antes, lista de espera)
 - [ ] Reservar entradas de Kew Gardens
-- [ ] Comprar seguro de viaje internacional (~$150 los 2)
+- Seguro de viaje: por ahora no (decisión de dic 2026)
 
 **Urgencia baja (1-2 semanas antes):**
 - [ ] Tramitar ETA UK (£20/persona, obligatorio para mexicanos)

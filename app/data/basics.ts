@@ -213,10 +213,9 @@ export const basics: BasicItem[] = [
     category: "documentos",
     description:
       "Cobertura mínima: médico €100K+, cancelación vuelo, pérdida equipaje, COVID. Para 23 días, 2 personas, cobertura UK + Irlanda + Francia (escala en París).",
-    priceUSD: 150,
-    status: "pendiente",
+    status: "opcional",
     forUser: "ambos",
-    notes: "$60-150 para 2 personas 23 días. World Nomads explorer plan o IATI Mochilero buenas opciones. Algunas tarjetas de crédito (Amex Platinum, Bancomer Tarjeta Oro) ya tienen seguro incluido — verificar antes de comprar aparte.",
+    notes: "Por ahora no lo vamos a comprar (dic 2026). $60-150 para 2 personas 23 días. World Nomads explorer plan o IATI Mochilero buenas opciones. Algunas tarjetas de crédito (Amex Platinum, Bancomer Tarjeta Oro) ya tienen seguro incluido — verificar antes de comprar aparte.",
   },
   {
     name: "Licencia de manejo + Permiso Internacional (IDP)",
@@ -246,7 +245,7 @@ export const basics: BasicItem[] = [
     category: "documentos",
     description:
       "UK e Irlanda son casi 100% contactless (tube, buses, pubs, mercados). Llevar al menos una tarjeta sin comisión por compras en moneda extranjera para cada uno, más una de respaldo guardada aparte.",
-    status: "pendiente",
+    status: "comprado",
     forUser: "ambos",
     notes: "Al pagar, elegir siempre cobrar en la moneda local (GBP/EUR), nunca en pesos: la conversión del comercio sale más cara. Avisar al banco del viaje. Efectivo: casi no hace falta, unas £50 y €50 para emergencias.",
   },
