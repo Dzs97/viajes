@@ -7,7 +7,7 @@
 
 ## TL;DR del proyecto
 
-**My Travel** — PWA de itinerario de viaje 23 días por Inglaterra, Irlanda y Escocia (1 – 23 may 2027). 2 personas, salida desde CDMX. Presupuesto total ~$14,580 USD / $290,282 MXN (hoteles económicos 8+, coches y vuelos internos con precios reales de dic 2026) (tipo de cambio 11 dic 2026).
+**My Travel** — PWA de itinerario de viaje 23 días por Inglaterra, Irlanda y Escocia (1 – 23 may 2027). 2 personas, salida desde CDMX. Presupuesto total ~$14,530 USD / $289,286 MXN (hoteles económicos 8+, coches y vuelos internos con precios reales de dic 2026) (tipo de cambio 11 dic 2026).
 
 - **Repo:** https://github.com/Dzs97/viajes
 - **Producción:** https://viajes-eight.vercel.app

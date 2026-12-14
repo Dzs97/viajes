@@ -83,8 +83,8 @@ export const budgets: CountryBudget[] = [
       },
       {
         label: "Vuelo Londres (LHR) → Dublín (DUB), sáb 8 may",
-        amount: 275,
-        detail: "Google Flights (13 dic 2026): Aer Lingus LHR 8:10 PM → DUB 9:30 PM ~$102/persona (tarifa básica, sin maleta documentada: ~$35 c/u, confirmar al reservar). La de 5:55 PM ~$77 si prefieren llegar antes, pero obliga a salir de Kew a las 3 PM.",
+        amount: 225,
+        detail: "Elegido, falta comprar: British Airways BA 834, LHR 5:55 PM → DUB 7:25 PM. ~$77/persona (Google Flights, 13 dic 2026) + maleta documentada ~$35 c/u: confirmar ambos al comprar.",
       },
       {
         label: "Entradas atracciones pagadas",

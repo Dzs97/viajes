@@ -212,31 +212,18 @@ export const bookings: Booking[] = [
 
   // ============ INVIERNO ============
   {
-    name: "Vuelo Londres → Dublín",
+    name: "Vuelo Londres → Dublín (BA 834)",
     category: "vuelo",
     countryId: "irlanda",
     day: "Día 8 · sáb 8 may",
     phase: "invierno",
-    price: "~$102 pp (Aer Lingus 8:10 PM) + maleta",
-    totalUSD: 275,
-    priceSource: "oficial",
-    url: gflights("Flights from LHR to DUB on 2027-05-08 one way"),
-    linkLabel: "Google Flights",
-    notes: "Google Flights (13 dic 2026): Aer Lingus LHR 8:10 PM → DUB 9:30 PM ~$102; también 7:40 y 9:10 PM. La tarifa básica no incluye maleta documentada (~$35 c/u, confirmar). Desde LHR, no STN/LGW.",
-  },
-  {
-    name: "Vuelo Londres → Dublín · opción 5:55 PM (BA 834)",
-    category: "vuelo",
-    countryId: "irlanda",
-    day: "Día 8 · sáb 8 may",
-    phase: "invierno",
-    price: "Ver precio en Skyscanner",
-    totalUSD: 0, // alternativa al vuelo de arriba: no sumar dos veces
+    price: "~$77 pp + maleta (confirmar en Skyscanner)",
+    totalUSD: 225,
     priceSource: "estimado",
     url: "https://www.skyscanner.com.mx/transporte/vuelos/lhr/dub/270508/itinerary/H4sIAAAAAAAA_-Py5fLm4uLisDQ1NTM1MDUQArPNzI1NjSyluDle8wuwSnAoCGqYK8E5whqSWmy6xkYmFgZGUNqK2cLYxIHRiwEArrMC508AAAA=?adultsv2=2&cabinclass=economy&childrenv2=&ref=home&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false&fare-attributes=checked-bag",
     linkLabel: "Skyscanner",
     notes:
-      "Alternativa, comprar solo uno de los dos. LHR 5:55 PM → DUB 7:25 PM, 2 adultos, búsqueda con maleta documentada. OJO: hay que salir de Kew ~2:30 PM (1 hora de visita en vez de 2.5) para estar en Heathrow ~4:15 PM.",
+      "Elegido, falta comprar. LHR 5:55 PM → DUB 7:25 PM, 2 adultos. Precio de la salida de 5:55 PM en Google Flights (13 dic 2026), + maleta ~$35 c/u: confirmar ambos antes de pagar. Plan B: Aer Lingus 8:10 PM (~$102 pp).",
   },
   {
     name: "Vuelo Dublín → Edimburgo",
@@ -423,7 +410,7 @@ export const bookings: Booking[] = [
     priceSource: "oficial",
     url: "https://www.kew.org/visit-kew-gardens/plan-your-visit/ticket-prices",
     linkLabel: "kew.org",
-    notes: "Precio de temporada alta 2026; el de 2027 puede subir un poco.",
+    notes: "Visita de 1 hora, 1:30-2:30 PM: hay que salir a tiempo para el vuelo de 5:55 PM. Precio de temporada alta 2026; el de 2027 puede subir un poco.",
   },
   {
     name: "Painted Hall (Greenwich)",
