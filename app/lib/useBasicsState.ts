@@ -101,14 +101,7 @@ export function useBasicsState() {
     setSaved((prev) => ({ ...prev, added: [...prev.added, item] }));
   };
 
-  const reset = () => {
-    if (typeof window !== "undefined") {
-      localStorage.removeItem(STORAGE_KEY);
-    }
-    setSaved(emptySaved);
-  };
-
-  return { items, updateItem, deleteItem, addItem, reset, hydrated };
+  return { items, updateItem, deleteItem, addItem, hydrated };
 }
 
 // Cycle through statuses on click

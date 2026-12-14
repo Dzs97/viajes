@@ -10,7 +10,7 @@ export default function BasicsSection() {
   const [currency, setCurrency] = useState<Currency>("MXN");
   const [editingIndex, setEditingIndex] = useState<number | null>(null);
   const [addingToCategory, setAddingToCategory] = useState<string | null>(null);
-  const { items, updateItem, deleteItem, addItem, reset, hydrated } = useBasicsState();
+  const { items, updateItem, deleteItem, addItem, hydrated } = useBasicsState();
 
   const grouped = groupByCategory(items);
   const total = totalCostUSD(items);
@@ -19,12 +19,6 @@ export default function BasicsSection() {
 
   // Get original index in items[] for each item (needed for updates)
   const getItemIndex = (item: BasicItem) => items.indexOf(item);
-
-  const handleResetClick = () => {
-    if (confirm("¿Resetear todos los items a los defaults del archivo? Se perderán tus cambios locales.")) {
-      reset();
-    }
-  };
 
   return (
     <section className="basics-section" id="basics">
@@ -41,9 +35,6 @@ export default function BasicsSection() {
             </button>
           ))}
         </div>
-        <button className="basics-reset-btn" onClick={handleResetClick} title="Resetear a defaults del archivo">
-          🔄 Reset
-        </button>
       </div>
 
       <div className="basics-grid">
