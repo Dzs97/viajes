@@ -30,7 +30,10 @@ export default function BookingsSection() {
   return (
     <section className="bookings-section">
       {bookingPhases.map((phase) => {
-        const items = bookings.filter((b) => b.phase === phase.id);
+        // Lo pagado va al final de cada fase
+        const items = bookings
+          .filter((b) => b.phase === phase.id)
+          .sort((a, b) => Number(a.status === "pagado") - Number(b.status === "pagado"));
         if (items.length === 0) return null;
         const total = getPhaseTotal(phase.id);
 
@@ -43,7 +46,7 @@ export default function BookingsSection() {
                 <p className="booking-phase-description">{phase.description}</p>
               </div>
               <div className="booking-phase-total">
-                <span className="booking-phase-total-label">Subtotal (2 personas)</span>
+                <span className="booking-phase-total-label">Falta por pagar (2 personas)</span>
                 <span className="booking-phase-total-amount">{formatUSD(total)}</span>
                 <span className="booking-phase-total-mxn">≈ {formatMXN(total)}</span>
               </div>
@@ -52,11 +55,12 @@ export default function BookingsSection() {
             <ul className="booking-list">
               {items.map((b) => {
                 const status = b.status ?? "pendiente";
+                const paid = status === "pagado";
                 return (
-                  <li key={b.name} className="booking-card">
+                  <li key={b.name} className={`booking-card ${paid ? "is-paid" : ""}`}>
                     <div className="booking-card-top">
                       <span className="booking-card-icon" aria-hidden="true">
-                        {categoryIcons[b.category]}
+                        {paid ? "✓" : categoryIcons[b.category]}
                       </span>
                       <div className="booking-card-heading">
                         <h3 className="booking-card-name">
@@ -76,12 +80,27 @@ export default function BookingsSection() {
                       {b.totalUSD > 0 && (
                         <span className="booking-card-price-total">2 pers. ≈ {formatUSD(b.totalUSD)}</span>
                       )}
-                      <span className={`booking-source booking-source-${b.priceSource}`}>
-                        {b.priceSource === "oficial" ? "precio oficial" : "estimado"}
-                      </span>
+                      {!paid && (
+                        <span className={`booking-source booking-source-${b.priceSource}`}>
+                          {b.priceSource === "oficial" ? "precio oficial" : "estimado"}
+                        </span>
+                      )}
                     </div>
 
-                    {b.notes && <p className="booking-card-notes">{b.notes}</p>}
+                    {b.todo && (
+                      <p className="booking-card-notes">
+                        <strong>Falta:</strong> {b.todo}
+                      </p>
+                    )}
+                    {b.notes &&
+                      (paid ? (
+                        <details className="booking-card-notes">
+                          <summary>Ver detalles</summary>
+                          {b.notes}
+                        </details>
+                      ) : (
+                        <p className="booking-card-notes">{b.notes}</p>
+                      ))}
 
                     <a
                       href={b.url}
@@ -89,7 +108,7 @@ export default function BookingsSection() {
                       rel="noopener noreferrer"
                       className="booking-card-link"
                     >
-                      Reservar en {b.linkLabel ?? "sitio oficial"} ↗
+                      {status === "pendiente" ? "Reservar en" : "Ver en"} {b.linkLabel ?? "sitio oficial"} ↗
                     </a>
                   </li>
                 );

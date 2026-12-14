@@ -29,6 +29,7 @@ export type Booking = {
   url: string;
   linkLabel?: string;
   notes?: string;
+  todo?: string; // lo que falta hacer aunque ya esté pagado (queda siempre visible)
   status?: BookingStatus;
 };
 
@@ -85,7 +86,8 @@ export const bookings: Booking[] = [
     url: "https://aeromexico.com/es-mx/mis-viajes",
     linkLabel: "AeroMéxico · Mis viajes",
     notes:
-      "Comprado: los 2 confirmados en los 3 vuelos, misma reserva. Llega a la Terminal 3. Faltan asientos: elegirlos en Mis viajes y revisar ahí si la tarifa incluye maleta documentada.",
+      "Comprado: los 2 confirmados en los 3 vuelos, misma reserva. Llega a la Terminal 3.",
+    todo: "elegir asientos en Mis viajes y revisar si la tarifa incluye maleta documentada.",
     status: "pagado",
   },
   {
@@ -100,7 +102,8 @@ export const bookings: Booking[] = [
     url: "https://wwws.airfrance.com.mx/es/",
     linkLabel: "Air France",
     notes:
-      "AF 1887 EDI 5:40 AM → CDG 8:45 AM; AM 6 CDG 2:55 PM → MEX 7:10 PM. Confirmar que las maletas van documentadas hasta MEX. Hacer check-in online 24h antes (desde Skye/Inverness).",
+      "AF 1887 EDI 5:40 AM → CDG 8:45 AM; AM 6 CDG 2:55 PM → MEX 7:10 PM.",
+    todo: "confirmar que las maletas van documentadas hasta MEX y hacer check-in online 24h antes (desde Skye/Inverness).",
     status: "pagado",
   },
   {
@@ -166,7 +169,8 @@ export const bookings: Booking[] = [
     priceSource: "oficial",
     url: "https://all.accor.com/hotel/5623/index.en.shtml",
     linkLabel: "ALL Accor",
-    notes: "PAGADO, NO reembolsable. ibis London Earls Court, 47 Lillie Road, SW6 1UD. Tel. +44 20 7610 0880. Check-in 1 may desde las 3 PM, check-out 8 may antes de las 12 PM. Llevar la tarjeta con la que se pagó: la piden en recepción. Sin desayuno. Pedir consigna de maletas el día 8.",
+    notes: "PAGADO, NO reembolsable. ibis London Earls Court, 47 Lillie Road, SW6 1UD. Tel. +44 20 7610 0880. Check-in 1 may desde las 3 PM, check-out 8 may antes de las 12 PM. Llevar la tarjeta con la que se pagó: la piden en recepción. Sin desayuno.",
+    todo: "preguntar si guardan las maletas el día 8 después del check-out.",
     status: "pagado",
   },
   {
@@ -637,6 +641,7 @@ export const bookings: Booking[] = [
   },
 ];
 
+// Solo lo que falta por pagar
 export function getPhaseTotal(phase: BookingPhase): number {
-  return bookings.filter((b) => b.phase === phase).reduce((sum, b) => sum + b.totalUSD, 0);
+  return bookings.filter((b) => b.phase === phase && b.status !== "pagado").reduce((sum, b) => sum + b.totalUSD, 0);
 }

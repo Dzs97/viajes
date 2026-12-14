@@ -48,7 +48,7 @@ export default function BudgetSection({ countryId }: { countryId: string }) {
         {budget.items.map((item, idx) => {
           const status = item.status ?? "pendiente";
           return (
-            <li className="budget-item" key={idx}>
+            <li className={`budget-item ${status === "pagado" ? "is-paid" : ""}`} key={idx}>
               <div className="budget-item-main">
                 <span className="budget-item-label">
                   {item.label}

@@ -95,7 +95,7 @@ export default function ExpenseBreakdown() {
                 {budget.items.map((item, idx) => {
                   const status = item.status ?? "pendiente";
                   return (
-                    <li className="expense-item" key={idx}>
+                    <li className={`expense-item ${status === "pagado" ? "is-paid" : ""}`} key={idx}>
                       <div className="expense-item-row">
                         <span className="expense-item-label">{item.label}</span>
                         <span className="expense-item-amount">
