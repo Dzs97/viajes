@@ -82,7 +82,7 @@ Estas variables tienen overrides en `[data-theme="dark"]`. Si añades colores nu
 - Transporte: contactless en todo Londres (cap zonas 1-2; más barato que la Travelcard). Sin coche en Inglaterra.
 
 ### Irlanda (completo - 10 días, días 8-17)
-- Día 8 sáb 8 may: TRANSICIÓN — Mañana Windsor Castle + Kew Gardens 1 hora (tren directo Windsor→Richmond) + recoger maletas + vuelo LHR→DUB 5:55 PM (BA 834, elegido, sin comprar)
+- Día 8 sáb 8 may: TRANSICIÓN — Kew Gardens 10 AM-1:45 PM (Windsor se quitó) + recoger maletas + vuelo LHR→DUB 5:55 PM (BA 834, elegido, sin comprar)
 - Días 9-17: Dublín → Galway → Cliffs of Moher → Sligo → Belfast → vuelo a Edimburgo la tarde del día 17 (primera noche en Edimburgo)
 - Coche rentado del día 10 al día 17 (7 días de renta, aeropuerto DUB)
 - Todos los datos en `app/data/trip.ts` con coordenadas reales y notas

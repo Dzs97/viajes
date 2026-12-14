@@ -293,19 +293,6 @@ export const bookings: Booking[] = [
     status: "reservado",
   },
   {
-    name: "Windsor Castle",
-    category: "entrada",
-    countryId: "inglaterra",
-    day: "Día 8 · sáb 8 may",
-    phase: "primavera",
-    price: "~£33",
-    totalUSD: 86,
-    priceSource: "oficial",
-    url: "https://www.rct.uk/visit/windsor-castle",
-    linkLabel: "rct.uk",
-    notes: "Primer horario (10 AM). Sábado: se llena. Cierra martes y miércoles.",
-  },
-  {
     name: "Tren Seven Sisters (West Brompton ↔ Seaford)",
     category: "transporte",
     countryId: "inglaterra",
@@ -410,7 +397,7 @@ export const bookings: Booking[] = [
     priceSource: "oficial",
     url: "https://www.kew.org/visit-kew-gardens/plan-your-visit/ticket-prices",
     linkLabel: "kew.org",
-    notes: "Visita de 1 hora, 1:30-2:30 PM: hay que salir a tiempo para el vuelo de 5:55 PM. Precio de temporada alta 2026; el de 2027 puede subir un poco.",
+    notes: "Entrar a las 10 AM y salir a la 1:45 PM por el vuelo de 5:55 PM. Precio de temporada alta 2026; el de 2027 puede subir un poco.",
   },
   {
     name: "Painted Hall (Greenwich)",

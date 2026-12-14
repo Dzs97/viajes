@@ -7,7 +7,7 @@
 
 ## TL;DR del proyecto
 
-**My Travel** — PWA de itinerario de viaje 23 días por Inglaterra, Irlanda y Escocia (1 – 23 may 2027). 2 personas, salida desde CDMX. Presupuesto total ~$14,530 USD / $289,286 MXN (hoteles económicos 8+, coches y vuelos internos con precios reales de dic 2026) (tipo de cambio 11 dic 2026).
+**My Travel** — PWA de itinerario de viaje 23 días por Inglaterra, Irlanda y Escocia (1 – 23 may 2027). 2 personas, salida desde CDMX. Presupuesto total ~$14,414 USD / $286,977 MXN (hoteles económicos 8+, coches y vuelos internos con precios reales de dic 2026) (tipo de cambio 11 dic 2026).
 
 - **Repo:** https://github.com/Dzs97/viajes
 - **Producción:** https://viajes-eight.vercel.app
@@ -77,7 +77,7 @@
 1. **Zapatos:** irán con **Adidas Terrex Skychaser GTX** (regular low, $160). Waterproof + Continental rubber outsole. Otros considerados (Salomon XT Whisper, Nike Vomero Roam, ACG Phassad) — descartados por no ser waterproof.
 2. **Basics editables** en la web con localStorage — NO sync entre dispositivos, aceptado el trade-off
 3. **Seven Sisters** vale la pena — día 7 en tren + bus (dic 2026, antes coche)
-4. **NO** ir a Cotswolds ni Windsor como day trip (queda Windsor como parte del día 8 transición con Kew)
+4. **NO** ir a Cotswolds ni Windsor (se quitó del día 8 en dic 2026; queda solo Kew)
 5. **Rebrand a "My Travel"** con ícono travel poster
 
 ---
@@ -94,7 +94,7 @@
 
 **Urgencia media (meses antes del viaje):**
 - [ ] Reservar The Witchery Edimburgo (~2 meses antes, lista de espera)
-- [ ] Reservar Windsor Castle + Kew Gardens entradas
+- [ ] Reservar entradas de Kew Gardens
 - [ ] Comprar seguro de viaje internacional (~$150 los 2)
 
 **Urgencia baja (1-2 semanas antes):**

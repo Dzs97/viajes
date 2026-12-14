@@ -66,9 +66,9 @@ export const budgets: CountryBudget[] = [
         detail: "Pago por viaje con tarjeta o celular contactless (uno por persona, siempre el mismo): cap diario zonas 1-2 £8.90 y cap semanal lun-dom £44.70 (tarifas 2026; las de 2027 salen en marzo). ~£70/persona con el trayecto desde Heathrow. Más barato que la 7-Day Travelcard zonas 1-6 (£81.60). Cubre tube, bus, Overground y DLR.",
       },
       {
-        label: "Transporte día 8 (Windsor, Kew y Heathrow)",
-        amount: 65,
-        detail: "2 personas: Paddington → Windsor & Eton Central + Windsor & Eton Riverside → Richmond (~£30), Kew → hotel (~£7) y Piccadilly line de Earl's Court a Heathrow (~£12).",
+        label: "Transporte día 8 (Kew y Heathrow)",
+        amount: 35,
+        detail: "2 personas: hotel ↔ Kew (~£14) y Piccadilly line de Earl's Court a Heathrow (~£12).",
       },
       {
         label: "Tour día Stonehenge + Bath + Stratford-upon-Avon",
@@ -88,8 +88,8 @@ export const budgets: CountryBudget[] = [
       },
       {
         label: "Entradas atracciones pagadas",
-        amount: 521,
-        detail: "Precios oficiales dic 2026: Westminster Abbey £32×2=$83, Tower of London £38×2=$98, St Paul's Cathedral £27×2=$70, Shakespeare's Globe tour ~£27×2=$70, Painted Hall Greenwich £19×2=$49, Windsor Castle ~£33×2=$86, Kew Gardens £25×2=$65. Varios sitios aún no publican precios 2027. El Royal Observatory está cerrado por obras. Reservar online para evitar colas. GRATIS: British Museum, National Gallery, Tate Modern, Sir John Soane's Museum, Sky Garden (reservar), Columbia Road Flower Market (dom), Queen's House y National Maritime Museum (Greenwich), St James's Park, Hill Garden Pergola, Holly Village, Cambio de Guardia Buckingham.",
+        amount: 435,
+        detail: "Precios oficiales dic 2026: Westminster Abbey £32×2=$83, Tower of London £38×2=$98, St Paul's Cathedral £27×2=$70, Shakespeare's Globe tour ~£27×2=$70, Painted Hall Greenwich £19×2=$49, Kew Gardens £25×2=$65. Varios sitios aún no publican precios 2027. El Royal Observatory está cerrado por obras. Reservar online para evitar colas. GRATIS: British Museum, National Gallery, Tate Modern, Sir John Soane's Museum, Sky Garden (reservar), Columbia Road Flower Market (dom), Queen's House y National Maritime Museum (Greenwich), St James's Park, Hill Garden Pergola, Holly Village, Cambio de Guardia Buckingham.",
       },
       {
         label: "Comida y bebidas (7 días)",

@@ -37,7 +37,7 @@ export const trip: Country[] = [
     flag: "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     subtitle: "Primera etapa · 7 días en Londres",
     description:
-      "Base en Londres centro con transporte público (contactless). Day trips a Stonehenge + Bath + Stratford-upon-Avon (tour) y Seven Sisters (acantilados de East Sussex en tren y bus). Día 8 = transición Windsor + Kew + vuelo a Dublín.",
+      "Base en Londres centro con transporte público (contactless). Day trips a Stonehenge + Bath + Stratford-upon-Avon (tour) y Seven Sisters (acantilados de East Sussex en tren y bus). Día 8 = transición Kew + vuelo a Dublín.",
     days: [
       {
         number: 1,
@@ -458,43 +458,35 @@ export const trip: Country[] = [
     flag: "☘",
     subtitle: "Segunda etapa · 10 días con coche",
     description:
-      "Día 8 transición (Windsor + Kew + vuelo Londres → Dublín). Loop circular desde Dublín por el oeste salvaje, el norte celta y la costa este. Coche rentado del día 10 al día 17.",
+      "Día 8 transición (Kew + vuelo Londres → Dublín). Loop circular desde Dublín por el oeste salvaje, el norte celta y la costa este. Coche rentado del día 10 al día 17.",
     days: [
       {
         number: 8,
-        title: "Windsor + Kew + vuelo a Dublín",
+        title: "Kew Gardens + vuelo a Dublín",
         narrative:
-          "Día de transición: mañana Windsor Castle, visita corta a Kew Gardens (tren directo Windsor → Richmond), recoger maletas y vuelo de 5:55 PM a Dublín. Cena ya en Dublín.",
+          "Día de transición: mañana tranquila en Kew Gardens con comida ahí mismo, recoger maletas y vuelo de 5:55 PM a Dublín. Cena ya en Dublín.",
         sleep: "Dublín centro",
         locations: [
           {
             name: "Checkout hotel Londres",
             lat: 51.4859,
             lng: -0.1992,
-            time: "8:30 AM",
+            time: "9:15 AM",
             notes: "Checkout, dejar maletas en consigna del hotel para recoger después de Kew.",
-          },
-          {
-            name: "Windsor Castle",
-            lat: 51.4839,
-            lng: -0.6044,
-            time: "10:00 AM",
-            duration: "2.5h",
-            notes: "Abre 10 AM: comprar el primer horario. Tren Paddington → Slough → Windsor & Eton Central (~40 min). Residencia oficial de la realeza. State Apartments + St George's Chapel. ~£33/persona online.",
           },
           {
             name: "Kew Gardens + Waterlily House",
             lat: 51.4787,
             lng: -0.2956,
-            time: "1:30 PM",
-            duration: "1h",
-            notes: "Tren directo Windsor & Eton Riverside → Richmond (SWR, ~40 min), luego 1 parada de District line/Overground a Kew Gardens. Con 1 hora: Palm House y Waterlily House. £25/persona online. Salir a las 2:30 PM a más tardar. Si Windsor se alarga, saltarse Kew e ir directo por las maletas.",
+            time: "10:00 AM",
+            duration: "3h45",
+            notes: "Metro West Brompton → Earl's Court → Kew Gardens (District line hacia Richmond, ~30 min). Abre 10 AM. Palm House, Temperate House, Waterlily House y comida en uno de los cafés. £25/persona online. Salir a la 1:45 PM a más tardar.",
           },
           {
             name: "Recoger maletas en hotel",
             lat: 51.4859,
             lng: -0.1992,
-            time: "3:05 PM",
+            time: "2:30 PM",
             duration: "15 min",
             notes: "District line Kew → Earl's Court → West Brompton (~30 min), recoger maletas de la consigna del hotel y volver a Earl's Court (1 estación).",
           },
@@ -502,7 +494,7 @@ export const trip: Country[] = [
             name: "Heathrow Airport (LHR)",
             lat: 51.47,
             lng: -0.4543,
-            time: "4:30 PM",
+            time: "3:45 PM",
             notes: "Vuelo elegido (falta comprarlo): British Airways BA 834, 5:55 PM → DUB 7:25 PM. BA suele salir de la Terminal 5: confirmar en el boleto. Piccadilly line directa desde Earl's Court (~55 min), tomar un tren que diga Terminal 5.",
           },
           {
