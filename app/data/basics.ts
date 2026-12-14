@@ -183,38 +183,6 @@ export const basics: BasicItem[] = [
     notes:
       "Comprar 2-3 unidades ($8-10 c/u). Alternativa: adaptador universal multi-país (~$25) si harán más viajes. NUNCA usar adaptador barato genérico para hair dryer o plancha (riesgo).",
   },
-  {
-    name: "Cables USB-C / Lightning extras",
-    brand: "—",
-    category: "electronica",
-    description:
-      "2-3 cables extra para no quedarse sin cargador. Incluir cable USB-C → USB-C, USB-C → Lightning, y un USB-A si tienen accesorios viejos.",
-    priceUSD: 30,
-    status: "pendiente",
-    forUser: "ambos",
-    notes: "Cable braided (con malla) dura más en viaje. Anker o ugreen son confiables.",
-  },
-  {
-    name: "Cargador rápido USB-C PD",
-    brand: "Anker / Apple",
-    category: "electronica",
-    description:
-      "Cargador de pared con USB-C Power Delivery para cargar celular + power bank simultáneamente. 30-65W suficiente.",
-    priceUSD: 40,
-    status: "opcional",
-    forUser: "ambos",
-    notes: "Si ya tienen sus cargadores rápidos de casa, no comprar. Solo si tienen cargadores viejos lentos.",
-  },
-  {
-    name: "Audífonos / earbuds",
-    brand: "AirPods Pro / Sony WF-1000XM5 / Bose",
-    category: "electronica",
-    description:
-      "Para los ~10.5h de ida (AM 7 directo a Londres) y el regreso de ~15h con escala en París. Con noise-cancelling marca diferencia en aviones.",
-    status: "opcional",
-    forUser: "ambos",
-    notes: "Si ya tienen, no comprar. Si planean comprar de todos modos, este es buen momento.",
-  },
 
   // ============ DOCUMENTOS ============
   {
@@ -285,17 +253,6 @@ export const basics: BasicItem[] = [
 
   // ============ SALUD ============
   {
-    name: "Repelente para midges (Smidge)",
-    brand: "Smidge / Avon Skin So Soft",
-    category: "salud",
-    description:
-      "CRÍTICO para Escocia (Highlands, Skye) y partes de Irlanda (Connemara). Los midges son mosquitos pequeñísimos que enjambran a partir de mayo. DEET no funciona muy bien — Smidge usa Saltidin y es la marca local recomendada.",
-    priceUSD: 15,
-    status: "pendiente",
-    forUser: "ambos",
-    notes: "Comprar en farmacias UK al llegar (Boots, Superdrug) — más fácil que traer de México. ~£8/botella. Los midges suelen salir de mediados a finales de mayo según el clima: el 20-22 may en Skye puede haber pocos. Comprarlo allá solo si los ven.",
-  },
-  {
     name: "Botiquín básico",
     brand: "—",
     category: "salud",
@@ -328,17 +285,6 @@ export const basics: BasicItem[] = [
     forUser: "ambos",
     notes: "Tamaño 100ml máximo para llevar en cabina (regla TSA + UK).",
   },
-  {
-    name: "Bálsamo labial + crema hidratante",
-    brand: "—",
-    category: "salud",
-    description:
-      "Viento de Skye y aire frío resecan labios y piel. Bálsamo SPF + crema facial básica.",
-    priceUSD: 15,
-    status: "pendiente",
-    forUser: "ambos",
-    notes: "Vaseline lip therapy o Carmex.",
-  },
 
   // ============ MISC ============
   {
@@ -351,39 +297,6 @@ export const basics: BasicItem[] = [
     status: "pendiente",
     forUser: "ambos",
     notes: "$25 × 2 botellas. Tamaño 500ml-750ml suficiente. Térmica si quieren agua fría/caliente en hikes.",
-  },
-  {
-    name: "Packing cubes / bolsas de compresión",
-    brand: "Eagle Creek / Decathlon / Amazon Basics",
-    category: "misc",
-    description:
-      "Organizar maleta por tipo de ropa. Crítico para moverse entre 11 hoteles diferentes durante 23 días sin desempacar/empacar caos.",
-    priceUSD: 30,
-    status: "opcional",
-    forUser: "ambos",
-    notes: "Set de 4-6 cubes ~$30. Cambia la experiencia de empacar/desempacar.",
-  },
-  {
-    name: "Toalla de microfibra",
-    brand: "Decathlon Quechua / PackTowl",
-    category: "misc",
-    description:
-      "Para Skye si caminan cerca de cascadas o tienen lluvia inesperada. Seca rápido, ocupa poco espacio. 1 grande compartida o 2 medianas.",
-    priceUSD: 20,
-    status: "opcional",
-    forUser: "ambos",
-    notes: "Travel size L ($15-20). No reemplaza la toalla del hotel pero útil para imprevistos.",
-  },
-  {
-    name: "Candado TSA para maletas",
-    brand: "—",
-    category: "misc",
-    description:
-      "Candado certificado TSA (combinación o llave). Si TSA / agentes de aeropuerto necesitan inspeccionar, lo abren con llave maestra sin cortarlo.",
-    priceUSD: 15,
-    status: "opcional",
-    forUser: "ambos",
-    notes: "$7-8 por candado, 2 unidades. Para maletas documentadas en vuelos internacionales.",
   },
 ];
 
