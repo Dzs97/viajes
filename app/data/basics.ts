@@ -102,6 +102,19 @@ export const basics: BasicItem[] = [
     url: "https://www.patagonia.com/search/?q=torrentshell%203l%20jacket",
   },
   {
+    // Sin priceUSD: es alternativa a la Torrentshell y el total sumaría las dos
+    name: "Opción 2 · Water Reactive Cheetah Rain Jacket (Black)",
+    brand: "Buchan",
+    category: "ropa",
+    description:
+      "Segunda opción a la Torrentshell, elegida por el diseño: negra lisa que muestra estampado de cheetah al mojarse. Unisex, 7,000 mm de impermeabilidad según la marca: bien para ciudad y lluvia normal, justa para horas de lluvia con viento en Skye o Cliffs of Moher.",
+    status: "opcional",
+    forUser: "ambos",
+    notes:
+      "€139 c/u lista para enviar o €119 en preventa (3-6 semanas): ~$301 o ~$258 USD por las 2, envío gratis arriba de €150. Al 13 dic 2026 la talla L negra solo estaba en preventa. Pedir en enero: hay reseñas con esperas de hasta 3 meses. Pagar con tarjeta de crédito o PayPal. La preventa solo se reembolsa completa los primeros 7 días. Probarla en la regadera al llegar: hay 14 días para devolverla, con envío a nuestro cargo.",
+    url: "https://buchan.store/products/cheetah-rain-jacket-water-reactive?variant=55727753953607",
+  },
+  {
     name: "Base layer térmico (Heattech, ya lo tenemos)",
     brand: "Uniqlo Heattech",
     category: "ropa",
