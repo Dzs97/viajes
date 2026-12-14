@@ -7,7 +7,7 @@
 
 ## TL;DR del proyecto
 
-**My Travel** — PWA de itinerario de viaje 23 días por Inglaterra, Irlanda y Escocia (1 – 23 may 2027). 2 personas, salida desde CDMX. Presupuesto total ~$14,580 USD / $290,282 MXN (hoteles económicos 8+, coches y vuelos internos con precios reales de nov 2026) (tipo de cambio 23 oct 2026).
+**My Travel** — PWA de itinerario de viaje 23 días por Inglaterra, Irlanda y Escocia (1 – 23 may 2027). 2 personas, salida desde CDMX. Presupuesto total ~$14,580 USD / $290,282 MXN (hoteles económicos 8+, coches y vuelos internos con precios reales de dic 2026) (tipo de cambio 11 dic 2026).
 
 - **Repo:** https://github.com/Dzs97/viajes
 - **Producción:** https://viajes-eight.vercel.app
@@ -16,12 +16,12 @@
 
 ---
 
-## Estado actual del sitio (última sesión, sep 2026)
+## Estado actual del sitio (última sesión, dic 2026)
 
 ### Rutas
 - `/` → Itinerario completo (hero, mapa general, breakdown de gastos colapsable, secciones por país)
 - `/basics` → Lista editable de items a comprar/empacar antes del viaje
-- `/reservas` → Qué reservar y cuándo, con precios reales (oct 2026) y links directos (`app/data/bookings.ts`)
+- `/reservas` → Qué reservar y cuándo, con precios reales (dic 2026) y links directos (`app/data/bookings.ts`)
 
 ### Componentes clave
 - **SiteHeader**: nav con tabs Itinerario/Basics, logo SVG del ícono, theme toggle
@@ -58,13 +58,12 @@
 
 ### Hoteles
 - Nivel 3-3.5★ centro (no lujo, bien ubicados)
-- Londres: 7 noches $1,400 (Bayswater/Bloomsbury/King's Cross)
-- Irlanda: 9 noches $1,100 (variedad)
-- Escocia: 7 noches $1,120 (Edimburgo Old Town + Fort William + Portree Skye + Edimburgo airport)
+- Londres: 7 noches $852, ibis Earls Court (pagado)
+- Irlanda: 9 noches $1,749 (cancelación gratis)
+- Escocia: 6 noches $1,514
 
 ### Vuelo internacional
-- Presupuestado $3,000 USD los 2 (multi-city CDMX→LHR / EDI→CDMX)
-- **Estrategia acordada:** aprovechar Hot Sale AeroMéxico (25 may - 2 jun cada año) y usar puntos Premier Rewards si aplica
+- **Comprado:** $52,114 MXN los 2 (AM 7 ida; AF 1887 + AM 6 regreso)
 
 ### Sync de Basics
 - **Intento fallido:** Vercel KV + PIN (revertido en commit revert — user prefirió simplicidad)

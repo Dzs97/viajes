@@ -41,7 +41,7 @@ export const trip: Country[] = [
     days: [
       {
         number: 1,
-        title: "Llegada a Londres + Soho evening",
+        title: "Llegada a Londres + Piccadilly y Covent Garden",
         narrative:
           "Llegada desde CDMX (AM 7, ~10.5h). Tarde-noche light: drop maletas, caminata por Piccadilly Circus y Covent Garden, cena casual cerca del hotel.",
         sleep: "Londres · ibis London Earls Court",
@@ -83,7 +83,7 @@ export const trip: Country[] = [
         title: "Domingo: Columbia Road + Brick Lane + Soane + British Museum + Sky Garden",
         narrative:
           "Día dominical aprovechando mercados que solo abren en domingo (Columbia Road Flower Market + Brick Lane Vintage Market), dos museos gratis en Bloomsbury/Holborn y sunset desde el rascacielos Walkie Talkie.",
-        sleep: "Londres central",
+        sleep: "Londres · ibis London Earls Court",
         locations: [
           {
             name: "Columbia Road Flower Market",
@@ -132,7 +132,7 @@ export const trip: Country[] = [
         title: "Westminster + West End",
         narrative:
           "Día de iconos políticos y reales: Buckingham con Cambio de Guardia, parques reales, Abadía, Big Ben, National Gallery y cena en Sherlock Holmes Pub.",
-        sleep: "Londres central",
+        sleep: "Londres · ibis London Earls Court",
         locations: [
           {
             name: "Buckingham Palace + Changing of the Guard",
@@ -205,7 +205,7 @@ export const trip: Country[] = [
         title: "City + South Bank (Tower, St Paul's, Tate Modern)",
         narrative:
           "Día denso por la City histórica y la ribera sur del Támesis, en línea recta de este a oeste: Tower of London, Leadenhall, catedral, Millennium Bridge, Tate Modern y dinner en Borough.",
-        sleep: "Londres central",
+        sleep: "Londres · ibis London Earls Court",
         locations: [
           {
             name: "Tower of London",
@@ -278,7 +278,7 @@ export const trip: Country[] = [
         title: "Day Trip · Stonehenge + Bath + Stratford-upon-Avon",
         narrative:
           "Tour en autobús de ~12 horas: círculo prehistórico de Stonehenge, Bath georgiana, los Cotswolds desde la carretera y Stratford-upon-Avon, el pueblo de Shakespeare.",
-        sleep: "Londres central",
+        sleep: "Londres · ibis London Earls Court",
         locations: [
           {
             name: "Salida del tour · Victoria Coach Station",
@@ -326,7 +326,7 @@ export const trip: Country[] = [
         title: "Greenwich + Hampstead",
         narrative:
           "Día de neighborhoods alejados del centro. Greenwich con su Painted Hall, Queen's House y el mirador de Greenwich Park, luego Hampstead con su pergola escondida y village pintoresco.",
-        sleep: "Londres central",
+        sleep: "Londres · ibis London Earls Court",
         locations: [
           {
             name: "Painted Hall (Greenwich)",
@@ -398,7 +398,7 @@ export const trip: Country[] = [
         title: "Day Trip · Seven Sisters Cliffs",
         narrative:
           "Day trip costero a los acantilados blancos de Seven Sisters en East Sussex, en tren y bus. Caminata por encima de los acantilados de Exceat a Birling Gap. Horarios aproximados: confirmar los de mayo antes de ir.",
-        sleep: "Londres central",
+        sleep: "Londres · ibis London Earls Court",
         locations: [
           {
             name: "Tren West Brompton → Seaford",
@@ -1024,11 +1024,11 @@ export const trip: Country[] = [
         sleep: "Fort William",
         locations: [
           {
-            name: "Recoger coche rentado + salida",
-            lat: 55.95,
-            lng: -3.192,
+            name: "Recoger coche en el aeropuerto de Edimburgo",
+            lat: 55.9486,
+            lng: -3.3642,
             time: "8:00 AM",
-            notes: "Oficina céntrica de Edimburgo (o en el aeropuerto, que tiene más automáticos y queda de camino). Pedir automático. Tener tarjeta de crédito + licencia + IDP. ~2h20 de manejo hasta Glencoe.",
+            notes: "En el aeropuerto EDI: más automáticos, queda de camino y ahí mismo se devuelve el día 22. Tram desde el centro (~35 min): salir ~7:15 AM. Pedir automático. Tener tarjeta de crédito + licencia + IDP. ~2h20 de manejo hasta Glencoe.",
           },
           {
             name: "Glencoe Valley (Three Sisters)",
@@ -1169,7 +1169,7 @@ export const trip: Country[] = [
             lat: 55.9505,
             lng: -3.368,
             time: "4:00 AM",
-            notes: "Despertar 3:15 AM. Salida 5:40 AM, llega a CDG 8:45 AM. Documentar maletas directo hasta MEX (confirmar que ambos vuelos están en la misma reserva). Seguridad abre ~4 AM.",
+            notes: "Despertar 3:15 AM. Salida 5:40 AM, llega a CDG 8:45 AM. Los dos vuelos están en la misma reserva: pedir que las maletas vayan documentadas directo hasta MEX. Seguridad abre ~4 AM.",
           },
           {
             name: "Paris CDG · escala",
