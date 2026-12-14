@@ -164,8 +164,7 @@ export const basics: BasicItem[] = [
     category: "ropa",
     description:
       "Mañanas en Skye y Highlands pueden bajar a 5-8°C. Atardecer en Old Man of Storr siempre es frío con viento.",
-    priceUSD: 60,
-    status: "pendiente",
+    status: "comprado",
     forUser: "ambos",
     notes: "$30/persona × 2. Guantes ligeros tipo Uniqlo Heattech sirven, no necesitan ser de ski. Beanie + bufanda merino ideal.",
   },
@@ -292,8 +291,7 @@ export const basics: BasicItem[] = [
     category: "misc",
     description:
       "Agua de la llave en UK e Irlanda es potable y deliciosa. Botella térmica para refill durante el día. Ahorra ~$5/día comprando agua.",
-    priceUSD: 50,
-    status: "pendiente",
+    status: "comprado",
     forUser: "ambos",
     notes: "$25 × 2 botellas. Tamaño 500ml-750ml suficiente. Térmica si quieren agua fría/caliente en hikes.",
   },
