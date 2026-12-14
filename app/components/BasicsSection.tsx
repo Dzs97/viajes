@@ -5,6 +5,7 @@ import { basicsCategories, groupByCategory, totalCostUSD, type BasicItem } from 
 import { exchangeRates, formatAmount, currencies, type Currency } from "../data/budget";
 import { useBasicsState, cycleStatus } from "../lib/useBasicsState";
 
+const isDone = (item: BasicItem) => item.status === "comprado" || item.status === "empacado";
 
 export default function BasicsSection() {
   const [currency, setCurrency] = useState<Currency>("MXN");
@@ -39,7 +40,8 @@ export default function BasicsSection() {
 
       <div className="basics-grid">
         {basicsCategories.map((cat) => {
-          const categoryItems = grouped[cat.id] ?? [];
+          // Lo que ya se tiene va al final de cada categoría
+          const categoryItems = (grouped[cat.id] ?? []).sort((a, b) => Number(isDone(a)) - Number(isDone(b)));
           return (
             <div key={cat.id} className="basics-category">
               <h3 className="basics-category-title">
@@ -128,6 +130,7 @@ function BasicItemCard({
   onDelete: () => void;
 }) {
   const status = item.status ?? "pendiente";
+  const done = isDone(item);
 
   if (isEditing) {
     return (
@@ -138,7 +141,7 @@ function BasicItemCard({
   }
 
   return (
-    <li className="basic-item">
+    <li className={`basic-item ${done ? "is-paid" : ""}`}>
       <div className="basic-item-main">
         <div className="basic-item-header">
           <span className="basic-item-name">
@@ -158,8 +161,18 @@ function BasicItemCard({
           <span className="basic-item-price">{formatAmount(item.priceUSD, currency)}</span>
         )}
       </div>
-      <p className="basic-item-description">{item.description}</p>
-      {item.notes && <p className="basic-item-notes">{item.notes}</p>}
+      {done ? (
+        <details className="basic-item-description">
+          <summary>Ver detalles</summary>
+          <p>{item.description}</p>
+          {item.notes && <p className="basic-item-notes">{item.notes}</p>}
+        </details>
+      ) : (
+        <>
+          <p className="basic-item-description">{item.description}</p>
+          {item.notes && <p className="basic-item-notes">{item.notes}</p>}
+        </>
+      )}
       <div className="basic-item-meta">
         {item.forUser && <span className="basic-item-tag">Para: {item.forUser}</span>}
         {item.url && (

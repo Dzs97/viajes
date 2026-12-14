@@ -2172,8 +2172,9 @@ a { color: inherit; text-decoration: none; }
   }
 }
 
-/* ============ YA PAGADO (reservas y presupuesto) ============ */
+/* ============ YA PAGADO O COMPRADO (reservas, presupuesto y basics) ============ */
 .is-paid.booking-card,
+.is-paid.basic-item,
 .is-paid.budget-item,
 .is-paid.expense-item {
   background: color-mix(in srgb, var(--accent-2) 12%, var(--bg-card));
@@ -2190,6 +2191,8 @@ a { color: inherit; text-decoration: none; }
 }
 
 .is-paid .status-pagado,
+.is-paid .status-comprado,
+.is-paid .status-empacado,
 .is-paid .booking-card-icon {
   background: var(--accent-2);
   color: var(--bg-card);
@@ -2197,6 +2200,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 .is-paid .budget-item-label::before,
+.is-paid .basic-item-name::before,
 .is-paid .expense-item-label::before {
   content: "✓ ";
   color: var(--accent-2);
@@ -2204,6 +2208,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 .is-paid .budget-item-amount,
+.is-paid .basic-item-price,
 .is-paid .expense-item-amount,
 .is-paid .booking-card-price-total {
   color: var(--accent-2);
@@ -2221,7 +2226,8 @@ a { color: inherit; text-decoration: none; }
   border: 1px solid currentColor;
 }
 
-.booking-card-notes summary {
+.booking-card-notes summary,
+.basic-item-description summary {
   cursor: pointer;
   color: var(--accent-2);
 }
