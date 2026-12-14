@@ -55,8 +55,8 @@ export const trip: Country[] = [
           },
           {
             name: "Hotel: ibis London Earls Court",
-            lat: 51.4859,
-            lng: -0.1992,
+            lat: 51.486217,
+            lng: -0.199267,
             time: "6:30 PM",
             notes: "PAGADO. 47 Lillie Road, SW6 1UD, tel. +44 20 7610 0880. Check-in desde las 3 PM, 7 noches (check-out 8 may antes de las 12 PM). Llevar la tarjeta con la que se pagó. Metro West Brompton (District line).",
           },
@@ -469,8 +469,8 @@ export const trip: Country[] = [
         locations: [
           {
             name: "Checkout hotel Londres",
-            lat: 51.4859,
-            lng: -0.1992,
+            lat: 51.486217,
+            lng: -0.199267,
             time: "9:15 AM",
             notes: "Checkout, dejar maletas en consigna del hotel para recoger después de Kew.",
           },
@@ -484,8 +484,8 @@ export const trip: Country[] = [
           },
           {
             name: "Recoger maletas en hotel",
-            lat: 51.4859,
-            lng: -0.1992,
+            lat: 51.486217,
+            lng: -0.199267,
             time: "2:30 PM",
             duration: "15 min",
             notes: "District line Kew → Earl's Court → West Brompton (~30 min), recoger maletas de la consigna del hotel y volver a Earl's Court (1 estación).",

@@ -217,13 +217,27 @@ export const bookings: Booking[] = [
     countryId: "irlanda",
     day: "Día 8 · sáb 8 may",
     phase: "invierno",
-    price: "~$77 pp + maleta (confirmar en Skyscanner)",
-    totalUSD: 225,
+    price: "£154.70 por los 2 (Económica Plus, 13 dic 2026)",
+    totalUSD: 200,
+    priceSource: "oficial",
+    url: "https://www.britishairways.com/nx/b/airselect/es/mex/book/summary/?scid=4c725092-368c-4f02-997b-347bf1ae4926",
+    linkLabel: "British Airways",
+    notes:
+      "Elegido, AÚN NO COMPRADO. LHR 5:55 PM → DUB 7:25 PM, 2 adultos. La tarifa Plus incluye 1 maleta documentada de 23 kg por persona según British Airways: confirmarlo antes de pagar. Este link puede caducar: si ya no abre, usar el de Skyscanner de abajo.",
+  },
+  {
+    name: "Respaldo del BA 834 (Skyscanner)",
+    category: "vuelo",
+    countryId: "irlanda",
+    day: "Día 8 · sáb 8 may",
+    phase: "invierno",
+    price: "Mismo vuelo",
+    totalUSD: 0, // mismo vuelo de arriba: no sumar dos veces
     priceSource: "estimado",
     url: "https://www.skyscanner.com.mx/transporte/vuelos/lhr/dub/270508/itinerary/H4sIAAAAAAAA_-Py5fLm4uLisDQ1NTM1MDUQArPNzI1NjSyluDle8wuwSnAoCGqYK8E5whqSWmy6xkYmFgZGUNqK2cLYxIHRiwEArrMC508AAAA=?adultsv2=2&cabinclass=economy&childrenv2=&ref=home&rtn=0&outboundaltsenabled=false&inboundaltsenabled=false&fare-attributes=checked-bag",
     linkLabel: "Skyscanner",
     notes:
-      "Elegido, falta comprar. LHR 5:55 PM → DUB 7:25 PM, 2 adultos. Precio de la salida de 5:55 PM en Google Flights (13 dic 2026), + maleta ~$35 c/u: confirmar ambos antes de pagar. Plan B: Aer Lingus 8:10 PM (~$102 pp).",
+      "Solo si caduca el link de British Airways. Elegir tarifa con maleta documentada. Otra opción: Aer Lingus 8:10 PM (~$102 pp + maleta).",
   },
   {
     name: "Vuelo Dublín → Edimburgo",

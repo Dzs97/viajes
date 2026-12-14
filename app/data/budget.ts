@@ -83,8 +83,8 @@ export const budgets: CountryBudget[] = [
       },
       {
         label: "Vuelo Londres (LHR) → Dublín (DUB), sáb 8 may",
-        amount: 225,
-        detail: "Elegido, falta comprar: British Airways BA 834, LHR 5:55 PM → DUB 7:25 PM. ~$77/persona (Google Flights, 13 dic 2026) + maleta documentada ~$35 c/u: confirmar ambos al comprar.",
+        amount: 200,
+        detail: "Elegido, falta comprar: British Airways BA 834, LHR 5:55 PM → DUB 7:25 PM. £154.70 por los 2 en tarifa Económica Plus (britishairways.com, 13 dic 2026), con maleta de 23 kg incluida.",
       },
       {
         label: "Entradas atracciones pagadas",
