@@ -77,9 +77,9 @@ export const budgets: CountryBudget[] = [
         status: "reservado",
       },
       {
-        label: "Coche rentado medio día (Seven Sisters)",
-        amount: 120,
-        detail: "Pick up en estación perimetral sur (East Croydon o similar — evitar central London por tarifas y tráfico). $60 renta + $20 gasolina + $7 parking Birling Gap + $20 seguro + $15 tube a/desde estación. Roundtrip ~80 millas. Manejar del lado izquierdo en UK — primera vez = estrés, ir despacio.",
+        label: "Tren y bus a Seven Sisters",
+        amount: 78,
+        detail: "2 personas: tren West Brompton ↔ Seaford con boletos Advance £40 (precio visto para feb 2027, confirmar el de mayo) + bus 12X ida y vuelta ~£20.",
       },
       {
         label: "Vuelo Londres (LHR) → Dublín (DUB), sáb 8 may",
@@ -94,7 +94,7 @@ export const budgets: CountryBudget[] = [
       {
         label: "Comida y bebidas (7 días)",
         amount: 1515,
-        detail: "7 días × ~$216/día para 2. Mix: desayuno casual/hotel ($30), lunch pub o mercado ($35), cena mid-range ($90-100), 2-3 pints/día ($25). Highlights: cena Sherlock Holmes Pub día 3, curry Brick Lane día 2 dom, dinner Borough Market area día 4, pub Hampstead día 6, lunch Alfriston día 7 Seven Sisters. Una cena especial opcional: The Ivy Market Grill ($120 los 2).",
+        detail: "7 días × ~$216/día para 2. Mix: desayuno casual/hotel ($30), lunch pub o mercado ($35), cena mid-range ($90-100), 2-3 pints/día ($25). Highlights: cena Sherlock Holmes Pub día 3, curry Brick Lane día 2 dom, dinner Borough Market area día 4, pub Hampstead día 6, lunch Birling Gap día 7 Seven Sisters. Una cena especial opcional: The Ivy Market Grill ($120 los 2).",
       },
       {
         label: "Teatro West End (opcional)",

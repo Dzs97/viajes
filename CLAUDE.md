@@ -78,8 +78,8 @@ Estas variables tienen overrides en `[data-theme="dark"]`. Si añades colores nu
 - Día 4 mar 4 may: City + South Bank en línea este→oeste (Tower, Leadenhall, Reflection Garden, St Paul's, Tate Modern, Shakespeare's Globe, Borough Market)
 - Día 5 mié 5 may: DAY TRIP tour RESERVADO (Stonehenge + Bath + Stratford-upon-Avon; sale 7:45 AM de Victoria Coach Station; no para en Castle Combe)
 - Día 6 jue 6 may: Greenwich (Painted Hall + Queen's House + National Maritime Museum + mirador de Greenwich Park; el Royal Observatory está cerrado por obras: patio hasta verano 2027, resto hasta 2028) + Hampstead (Hill Garden Pergola + Holly Village)
-- Día 7 vie 7 may: DAY TRIP Seven Sisters (acantilados East Sussex con coche rentado medio día desde East Croydon)
-- Transporte: contactless en todo Londres (cap zonas 1-2; más barato que la Travelcard). Coche rentado solo el día 7 (medio día).
+- Día 7 vie 7 may: DAY TRIP Seven Sisters (acantilados East Sussex en tren West Brompton ↔ Seaford + bus 12X; boletos a la venta desde ~mediados de feb 2027)
+- Transporte: contactless en todo Londres (cap zonas 1-2; más barato que la Travelcard). Sin coche en Inglaterra.
 
 ### Irlanda (completo - 10 días, días 8-17)
 - Día 8 sáb 8 may: TRANSICIÓN — Mañana Windsor Castle + Tarde Kew Gardens (tren directo Windsor→Richmond) + recoger maletas + vuelo nocturno LHR→DUB

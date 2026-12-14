@@ -242,7 +242,7 @@ export const basics: BasicItem[] = [
     brand: "—",
     category: "documentos",
     description:
-      "Para rentar coche en Inglaterra (día 7), Irlanda y Escocia. Licencia mexicana vigente + IDP (Permiso Internacional de Conducir). Como la licencia está en español, varias rentadoras lo piden.",
+      "Para rentar coche en Irlanda y Escocia. Licencia mexicana vigente + IDP (Permiso Internacional de Conducir). Como la licencia está en español, varias rentadoras lo piden.",
     priceUSD: 50,
     status: "pendiente",
     forUser: "Diego",

@@ -7,7 +7,7 @@
 
 ## TL;DR del proyecto
 
-**My Travel** — PWA de itinerario de viaje 23 días por Inglaterra, Irlanda y Escocia (1 – 23 may 2027). 2 personas, salida desde CDMX. Presupuesto total ~$14,622 USD / $291,118 MXN (hoteles económicos 8+, coches y vuelos internos con precios reales de nov 2026) (tipo de cambio 23 oct 2026).
+**My Travel** — PWA de itinerario de viaje 23 días por Inglaterra, Irlanda y Escocia (1 – 23 may 2027). 2 personas, salida desde CDMX. Presupuesto total ~$14,580 USD / $290,282 MXN (hoteles económicos 8+, coches y vuelos internos con precios reales de nov 2026) (tipo de cambio 23 oct 2026).
 
 - **Repo:** https://github.com/Dzs97/viajes
 - **Producción:** https://viajes-eight.vercel.app
@@ -51,7 +51,7 @@
 2. Fecha inicio se movió de lun 17 may 2027 → sáb 15 may 2027 → **sáb 1 may 2027** (oct 2026) para evitar bank holiday 31 may + half-term inglés + Chelsea Flower Show + June bank holiday irlandés. Se mantuvo inicio en sábado (Sunday cluster: Columbia Road + Brick Lane; el Barbican Conservatory cerró hasta 2030).
 
 ### Coche
-- **Inglaterra**: sin coche excepto medio día para Seven Sisters (día 7, ~$115)
+- **Inglaterra**: sin coche. Seven Sisters (día 7) en tren + bus 12X, ~$78
 - **Irlanda**: coche 7 días (día 10-17), ~$520 renta + $275 gasolina
 - **Escocia**: coche 3 días (día 20-22) para Highlands+Skye, $250 renta + $120 gasolina
 - Resto: transporte público (contactless en Londres, tren para transiciones)
@@ -77,7 +77,7 @@
 
 1. **Zapatos:** irán con **Adidas Terrex Skychaser GTX** (regular low, $160). Waterproof + Continental rubber outsole. Otros considerados (Salomon XT Whisper, Nike Vomero Roam, ACG Phassad) — descartados por no ser waterproof.
 2. **Basics editables** en la web con localStorage — NO sync entre dispositivos, aceptado el trade-off
-3. **Seven Sisters** vale la pena — agregar día + coche medio día
+3. **Seven Sisters** vale la pena — día 7 en tren + bus (dic 2026, antes coche)
 4. **NO** ir a Cotswolds ni Windsor como day trip (queda Windsor como parte del día 8 transición con Kew)
 5. **Rebrand a "My Travel"** con ícono travel poster
 
