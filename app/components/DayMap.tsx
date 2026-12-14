@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { getCurrentTheme, loadGoogleMaps, mapStyles } from "./mapsLoader";
+import { useEffect, useRef } from "react";
+import L from "leaflet";
+import { createMap } from "./leafletMap";
 import type { Location } from "../data/trip";
 
 /**
@@ -37,157 +38,42 @@ function buildRouteUrl(locations: Location[]): string {
 
 export default function DayMap({ locations }: { locations: Location[] }) {
   const containerRef = useRef<HTMLDivElement>(null);
-  const mapRef = useRef<google.maps.Map | null>(null);
-  const markersRef = useRef<google.maps.Marker[]>([]);
-  const polylineRef = useRef<google.maps.Polyline | null>(null);
-  const infoWindowRef = useRef<google.maps.InfoWindow | null>(null);
-  const [error, setError] = useState<string | null>(null);
-  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     if (!containerRef.current || locations.length === 0) return;
 
-    let cancelled = false;
+    const map = createMap(containerRef.current, locations, 50);
 
-    loadGoogleMaps()
-      .then((google) => {
-        if (cancelled || !containerRef.current) return;
+    L.polyline(
+      locations.map((l) => [l.lat, l.lng]),
+      { className: "map-route", interactive: false }
+    ).addTo(map);
 
-        const theme = getCurrentTheme();
-        const bounds = new google.maps.LatLngBounds();
-        locations.forEach((loc) => bounds.extend({ lat: loc.lat, lng: loc.lng }));
-
-        const map = new google.maps.Map(containerRef.current, {
-          center: bounds.getCenter(),
-          zoom: 9,
-          styles: mapStyles[theme],
-          mapTypeControl: false,
-          streetViewControl: false,
-          fullscreenControl: true,
-          zoomControl: true,
-          gestureHandling: "greedy",
-        });
-
-        mapRef.current = map;
-        infoWindowRef.current = new google.maps.InfoWindow();
-
-        locations.forEach((loc, idx) => {
-          const marker = new google.maps.Marker({
-            position: { lat: loc.lat, lng: loc.lng },
-            map,
-            label: {
-              text: String(idx + 1),
-              color: "#ffffff",
-              fontSize: "12px",
-              fontWeight: "700",
-              fontFamily: "JetBrains Mono, monospace",
-            },
-            icon: {
-              path: google.maps.SymbolPath.CIRCLE,
-              scale: 14,
-              fillColor: theme === "dark" ? "#e87a5d" : "#c84c2a",
-              fillOpacity: 1,
-              strokeColor: theme === "dark" ? "#16201d" : "#fbf6ec",
-              strokeWeight: 3,
-            },
-            title: loc.name,
-          });
-
-          marker.addListener("click", () => {
-            const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${loc.lat},${loc.lng}`;
-            const content = `
+    locations.forEach((loc, idx) => {
+      const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${loc.lat},${loc.lng}`;
+      L.marker([loc.lat, loc.lng], {
+        icon: L.divIcon({ className: "map-marker", html: String(idx + 1), iconSize: [30, 30] }),
+        title: loc.name,
+        riseOnHover: true,
+      })
+        .bindPopup(
+          `
               <div class="popup-content">
                 <div class="popup-title">${escapeHtml(loc.name)}</div>
                 ${loc.time ? `<div class="popup-time">${escapeHtml(loc.time)}${loc.duration ? ` · ${escapeHtml(loc.duration)}` : ""}</div>` : ""}
                 ${loc.notes ? `<div class="popup-notes">${escapeHtml(loc.notes)}</div>` : ""}
                 <a class="popup-link" href="${googleMapsUrl}" target="_blank" rel="noopener noreferrer">Ver ubicación en Google Maps →</a>
               </div>
-            `;
-            infoWindowRef.current?.setContent(content);
-            infoWindowRef.current?.open(map, marker);
-          });
-
-          markersRef.current.push(marker);
-        });
-
-        polylineRef.current = new google.maps.Polyline({
-          path: locations.map((l) => ({ lat: l.lat, lng: l.lng })),
-          geodesic: false,
-          strokeColor: theme === "dark" ? "#e87a5d" : "#c84c2a",
-          strokeOpacity: 0,
-          icons: [
-            {
-              icon: {
-                path: "M 0,-1 0,1",
-                strokeOpacity: 0.8,
-                scale: 3,
-              },
-              offset: "0",
-              repeat: "12px",
-            },
-          ],
-          map,
-        });
-
-        if (locations.length > 1) {
-          map.fitBounds(bounds, 50);
-        }
-
-        setLoading(false);
-      })
-      .catch((err) => {
-        if (cancelled) return;
-        console.error("Google Maps error:", err);
-        setError(err.message || "Error cargando Google Maps");
-        setLoading(false);
-      });
+            `,
+          { maxWidth: 240, maxHeight: 260 }
+        )
+        .addTo(map);
+    });
 
     return () => {
-      cancelled = true;
-      markersRef.current.forEach((m) => m.setMap(null));
-      markersRef.current = [];
-      polylineRef.current?.setMap(null);
-      infoWindowRef.current?.close();
+      map.remove();
     };
   }, [locations]);
-
-  useEffect(() => {
-    const observer = new MutationObserver(() => {
-      if (!mapRef.current) return;
-      const theme = getCurrentTheme();
-      mapRef.current.setOptions({
-        styles: mapStyles[theme],
-      });
-      markersRef.current.forEach((marker) => {
-        marker.setIcon({
-          path: google.maps.SymbolPath.CIRCLE,
-          scale: 14,
-          fillColor: theme === "dark" ? "#e87a5d" : "#c84c2a",
-          fillOpacity: 1,
-          strokeColor: theme === "dark" ? "#16201d" : "#fbf6ec",
-          strokeWeight: 3,
-        });
-      });
-      if (polylineRef.current) {
-        polylineRef.current.setOptions({
-          icons: [
-            {
-              icon: {
-                path: "M 0,-1 0,1",
-                strokeOpacity: 0.8,
-                strokeColor: theme === "dark" ? "#e87a5d" : "#c84c2a",
-                scale: 3,
-              },
-              offset: "0",
-              repeat: "12px",
-            },
-          ],
-        });
-      }
-    });
-    observer.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
-    return () => observer.disconnect();
-  }, []);
 
   if (locations.length === 0) return null;
 
@@ -210,16 +96,6 @@ export default function DayMap({ locations }: { locations: Location[] }) {
         </span>
       </a>
       <div className="map-wrapper">
-        {loading && <div className="map-loading">Cargando mapa…</div>}
-        {error && (
-          <div className="map-error">
-            <strong>No se pudo cargar el mapa</strong>
-            <span>{error}</span>
-            <span style={{ fontSize: "0.8rem", marginTop: "0.5rem" }}>
-              Verifica que tu API key esté en .env.local y tenga Maps JavaScript API activada.
-            </span>
-          </div>
-        )}
         <div ref={containerRef} className="map-container" />
       </div>
     </div>

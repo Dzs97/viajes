@@ -11,7 +11,7 @@ URL en producción: `https://viajes-eight.vercel.app/`
 ## Stack
 
 - **Next.js 14** (App Router, TypeScript)
-- **Google Maps JavaScript API** (`@googlemaps/js-api-loader`) — requiere API key
+- **Leaflet + OpenStreetMap** (`leaflet`): sin API key ni costo
 - **CSS variables puras** para theming (sin Tailwind, sin styled-components)
 - **Deploy:** Vercel, conectado a repo de GitHub
 - **Sin base de datos:** todo el contenido vive en archivos `.ts` estáticos
@@ -22,8 +22,8 @@ URL en producción: `https://viajes-eight.vercel.app/`
 app/
   components/
     DayCard.tsx          Card expandible por día (click para abrir/cerrar)
-    DayMap.tsx           Mapa Google Maps + botón "abrir ruta en Google Maps"
-    mapsLoader.ts        Singleton para cargar Google Maps API una sola vez
+    DayMap.tsx           Mapa del día (OpenStreetMap) + botón "abrir ruta en Google Maps"
+    leafletMap.ts        Crea el mapa base de OpenStreetMap (lo usan DayMap y OverviewMap)
     ThemeToggle.tsx      Toggle light/dark (persiste en localStorage)
     ScrollToTop.tsx      Botón flotante "volver arriba"
     ExportMenu.tsx       Botón flotante → PDF (vía print) o Markdown
@@ -37,8 +37,6 @@ app/
   globals.css            Estilos completos (vanilla CSS + custom properties)
   layout.tsx             Layout raíz
   page.tsx               Página principal (ensambla todo)
-.env.example             Template para NEXT_PUBLIC_GOOGLE_MAPS_API_KEY
-.env.local               (no en git) API key real
 ```
 
 ## Convenciones importantes
@@ -156,17 +154,16 @@ Antes de hacer push, ejecuta `npm run build` para verificar que no hay errores d
 ## Deploy
 
 1. Push a `main` en GitHub → Vercel re-despliega automáticamente
-2. La env var `NEXT_PUBLIC_GOOGLE_MAPS_API_KEY` ya está configurada en Vercel
+2. No hay variables de entorno
 3. Tiempo aproximado de build + deploy: ~45 segundos
 
 ## Decisiones técnicas tomadas (no revertir sin razón)
 
-1. **Google Maps en vez de Leaflet:** mejor UX, integración con Google Maps app en móvil, dark mode nativo. La API key tiene tier gratuito generoso ($200/mes).
+1. **Leaflet + OpenStreetMap en vez de Google Maps (dic 2026):** la API key de Google pedía activar facturación con tarjeta. El botón "abrir ruta" sigue yendo a Google Maps (no usa API key). El modo oscuro es un filtro CSS sobre las imágenes del mapa.
 2. **Vanilla CSS en vez de Tailwind:** el dueño prefiere control directo y la estética es muy específica.
 3. **Sin CMS, sin base de datos:** el contenido se edita en TypeScript. Para este caso de uso (un solo viaje, edits poco frecuentes) es lo más simple.
-4. **`NEXT_PUBLIC_` prefix en la API key:** necesario porque Google Maps es client-side. La seguridad real viene de las HTTP referrer restrictions en Google Cloud Console.
-5. **`gestureHandling: "greedy"`** en los mapas: permite scroll del mapa con un dedo en móvil sin que se quede atorado el scroll de la página (`cooperative` requería 2 dedos y era confuso).
-6. **Mapas lazy-loaded** cuando se expande el día: ahorra cuota de Google Maps API.
+4. **Arrastre con un dedo** en los mapas (es el comportamiento normal de Leaflet).
+5. **Mapas lazy-loaded** cuando se expande el día: la página carga más rápido.
 
 ## Cosas que el owner ha mencionado querer (backlog)
 
@@ -191,7 +188,6 @@ El owner habla **español** principalmente. Responde en español. Es directo, le
 |---|---|---|
 | Repo GitHub `Dzs97/viajes` | personal (`Dzs97`, `dzurita97@gmail.com`) | **Público.** Las credenciales de git en el Keychain de macOS funcionan para los repos de Dzs97. |
 | Vercel (`viajes-eight.vercel.app`) | personal (Dzs97) | Auto-deploy al hacer push a `main`. |
-| Google Maps JS API | Google Cloud del owner (**sin verificar si es personal o de trabajo**) | `NEXT_PUBLIC_GOOGLE_MAPS_API_KEY` en Vercel y en `.env.local` (no en git). Se protege con HTTP referrer restrictions. |
 
 No usa base de datos ni Anthropic API. `.claude/settings.local.json` solo tiene permisos (sin MCP, hooks ni comandos propios).
 

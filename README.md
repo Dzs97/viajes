@@ -1,49 +1,12 @@
 # Three Weeks — Itinerario Irlanda · Escocia · Inglaterra
 
-Página web personal con el itinerario completo de viaje. **Google Maps**, dark mode, mobile-friendly.
+Página web personal con el itinerario completo de viaje. Mapas de **OpenStreetMap**, dark mode, mobile-friendly.
 
 ## Stack
 
 - **Next.js 14** (App Router)
-- **Google Maps JavaScript API** (`@googlemaps/js-api-loader`)
+- **Leaflet + OpenStreetMap** (sin API key)
 - **CSS variables** para theming (light/dark)
-
----
-
-## ⚠️ Setup INDISPENSABLE: API Key
-
-Sin la API key, los mapas no cargan. Sigue estos pasos:
-
-### Localmente
-
-1. Copia `.env.example` a `.env.local`:
-   ```bash
-   cp .env.example .env.local
-   ```
-2. Abre `.env.local` y pega tu API key:
-   ```
-   NEXT_PUBLIC_GOOGLE_MAPS_API_KEY=AIzaSy...tu_key_aqui
-   ```
-3. **NUNCA** subas `.env.local` a GitHub. El `.gitignore` ya la excluye.
-
-### En Vercel (para producción)
-
-1. Dashboard del proyecto → **Settings** → **Environment Variables**
-2. Add new:
-   - **Key:** `NEXT_PUBLIC_GOOGLE_MAPS_API_KEY`
-   - **Value:** tu API key real
-   - **Environments:** marca los tres (Production, Preview, Development)
-3. Save y re-deploy
-
-### Restricciones de seguridad en Google Cloud (críticas)
-
-Tu API key debe estar restringida a:
-
-- **HTTP referrers:**
-  - `http://localhost:3000/*`
-  - `https://*.vercel.app/*`
-  - `https://tu-dominio-custom.com/*` (si tienes uno)
-- **API restrictions:** solo "Maps JavaScript API"
 
 ---
 
@@ -73,9 +36,8 @@ Abre [http://localhost:3000](http://localhost:3000).
    git push -u origin main
    ```
 3. Entra a [vercel.com](https://vercel.com) → **Add New Project** → importa el repo.
-4. **ANTES de hacer deploy:** click en "Environment Variables" y agrega `NEXT_PUBLIC_GOOGLE_MAPS_API_KEY`.
-5. Click en **Deploy**.
-6. En ~1 minuto tendrás tu URL pública.
+4. Click en **Deploy**.
+5. En ~1 minuto tendrás tu URL pública.
 
 Cada `git push` futuro re-despliega automáticamente.
 
@@ -85,8 +47,6 @@ Cada `git push` futuro re-despliega automáticamente.
 npm install -g vercel
 vercel
 ```
-
-Cuando pregunte por env vars, agrega `NEXT_PUBLIC_GOOGLE_MAPS_API_KEY`.
 
 ---
 
@@ -125,22 +85,21 @@ Para agregar un día nuevo:
 app/
   components/
     DayCard.tsx       Card expandible por día
-    DayMap.tsx        Mapa Google Maps con marcadores
+    DayMap.tsx        Mapa del día con marcadores
     ThemeToggle.tsx   Toggle light/dark
-    mapsLoader.ts     Singleton para cargar Google Maps API
+    leafletMap.ts     Crea el mapa base de OpenStreetMap
   data/
     trip.ts           ← TODO EL CONTENIDO ESTÁ AQUÍ
   globals.css         Estilos
   layout.tsx
   page.tsx            Página principal
-.env.example          Template para tu API key
 ```
 
 ---
 
 ## Features
 
-- ✓ Google Maps interactivo (zoom, drag, pan, satellite)
+- ✓ Mapa interactivo (zoom, drag, pan)
 - ✓ Marcadores numerados por día con popups
 - ✓ Click en marcador → popup con info + botón "Abrir en Google Maps"
 - ✓ Línea punteada conectando paradas en orden
@@ -149,15 +108,3 @@ app/
 - ✓ Mobile-friendly con gestos táctiles
 - ✓ Sticky header con navegación entre países
 - ✓ Lazy load de mapas (solo cargan cuando se expande el día)
-
----
-
-## Costo estimado de Google Maps
-
-Para una página personal con ~10 visitas/día, mostrando ~25 mapas en total:
-
-- ~250 map loads/día × 30 días = ~7,500 map loads/mes
-- Costo: ~$52 USD/mes... **PERO** Google da $200 USD de crédito gratis mensual
-- **Costo real: $0**
-
-Si pones límite de quota en Google Cloud (recomendado: 1000 map loads/día), garantizas que jamás llegues al límite del crédito gratuito.

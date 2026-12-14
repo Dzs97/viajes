@@ -11,7 +11,7 @@
 
 - **Repo:** https://github.com/Dzs97/viajes
 - **Producción:** https://viajes-eight.vercel.app
-- **Stack:** Next.js 14 App Router + TypeScript + vanilla CSS + Google Maps + Vercel
+- **Stack:** Next.js 14 App Router + TypeScript + vanilla CSS + Leaflet/OpenStreetMap + Vercel
 - **Owner:** Diego Zurita (dzurita97@gmail.com en git, diego@need.ai email personal)
 
 ---
@@ -140,7 +140,7 @@ Ideas mías (Claude) que quedaron abiertas:
    cd trip-final
    npm install
    ```
-5. Verificar `.env.local` con `NEXT_PUBLIC_GOOGLE_MAPS_API_KEY` (no está en git — pedir de Vercel dashboard si se perdió)
+5. No hace falta ninguna API key ni `.env.local`
 6. `npm run dev` para desarrollo local
 
 ---
