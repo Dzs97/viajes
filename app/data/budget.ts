@@ -71,9 +71,10 @@ export const budgets: CountryBudget[] = [
         detail: "2 personas: Paddington → Windsor & Eton Central + Windsor & Eton Riverside → Richmond (~£30), Kew → hotel (~£7) y Piccadilly line de Earl's Court a Heathrow (~£12).",
       },
       {
-        label: "Tour día Wiltshire (Stonehenge + Bath + Castle Combe)",
-        amount: 300,
-        detail: "Precio cotizado en USD por agencias (no se recalcula). Tour organizado de día completo desde Londres con bus + guía + entradas a Stonehenge y Roman Baths. ~$130-180/persona según si incluye entradas (precios oct 2026). Operadores: Golden Tours, Premium Tours, Evan Evans. Recoge en hotel central o Victoria Coach. 10-12h. Alternativa self-drive con renta de auto 1 día ~$130 total.",
+        label: "Tour día Stonehenge + Bath + Stratford-upon-Avon",
+        amount: 331.2,
+        detail: "RESERVADO: $331.20 USD por los 2 (Premium Tours vía Tripadvisor), se cobra el 3 may 2027. Cancelación gratis antes de esa fecha. No incluye comida, propinas ni entrada a los Roman Baths.",
+        status: "reservado",
       },
       {
         label: "Coche rentado medio día (Seven Sisters)",

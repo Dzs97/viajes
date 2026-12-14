@@ -74,9 +74,9 @@ Estas variables tienen overrides en `[data-theme="dark"]`. Si añades colores nu
 ### Inglaterra (completo - 7 días, días 1-7)
 - Día 1 sáb 1 may: Llegada + Piccadilly + Covent Garden evening
 - Día 2 dom 2 may: SUNDAY CLUSTER (Columbia Road Flower Market + Brick Lane Vintage Market + Soane's Museum + British Museum + Sky Garden sunset). El Barbican Conservatory cerró por restauración hasta 2030.
-- Día 3 lun 3 may (bank holiday): Westminster + West End (Abbey, Buckingham, National Gallery, Sherlock Holmes Pub, opcional teatro)
+- Día 3 lun 3 may (bank holiday): Westminster + West End (Buckingham con Cambio de Guardia, Abbey 12:30 PM, National Gallery, Sherlock Holmes Pub, opcional teatro)
 - Día 4 mar 4 may: City + South Bank en línea este→oeste (Tower, Leadenhall, Reflection Garden, St Paul's, Tate Modern, Shakespeare's Globe, Borough Market)
-- Día 5 mié 5 may: DAY TRIP Wiltshire (Stonehenge + Bath + Castle Combe, tour organizado, solo sale los miércoles)
+- Día 5 mié 5 may: DAY TRIP tour RESERVADO (Stonehenge + Bath + Stratford-upon-Avon; sale 7:45 AM de Victoria Coach Station; no para en Castle Combe)
 - Día 6 jue 6 may: Greenwich (Painted Hall + Queen's House + National Maritime Museum + mirador de Greenwich Park; el Royal Observatory está cerrado por obras: patio hasta verano 2027, resto hasta 2028) + Hampstead (Hill Garden Pergola + Holly Village)
 - Día 7 vie 7 may: DAY TRIP Seven Sisters (acantilados East Sussex con coche rentado medio día desde East Croydon)
 - Transporte: contactless en todo Londres (cap zonas 1-2; más barato que la Travelcard). Coche rentado solo el día 7 (medio día).
