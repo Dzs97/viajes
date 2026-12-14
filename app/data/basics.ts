@@ -191,7 +191,7 @@ export const basics: BasicItem[] = [
     category: "documentos",
     description:
       "VERIFICAR que esté vigente con mínimo 6 meses después del fin del viaje (23 may 2027 + 6 meses = vencimiento ≥ nov 2027). Si vence antes, renovar YA.",
-    status: "pendiente",
+    status: "comprado",
     forUser: "ambos",
     notes: "Mexicanos NO necesitan visa para UK, Irlanda ni Schengen (estancia <90 días). Solo pasaporte + boleto de regreso + capacidad financiera demostrable. ETIAS (permiso Schengen): a dic 2026 no tiene fecha oficial de inicio, se espera en 2027. No hace falta si se quedan en la zona de tránsito en París; si piensan salir del aeropuerto, revisar en abril si ya es obligatorio.",
   },
