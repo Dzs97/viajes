@@ -131,7 +131,7 @@ export const trip: Country[] = [
         number: 3,
         title: "Westminster + West End",
         narrative:
-          "Día de iconos políticos y reales: Buckingham con Cambio de Guardia, parques reales, Abadía, Big Ben, National Gallery y cena en Sherlock Holmes Pub.",
+          "Día de iconos políticos y reales: Buckingham con Cambio de Guardia, parques reales, Abadía, Big Ben, National Gallery, compras en Vivienne Westwood y cena en Sherlock Holmes Pub.",
         sleep: "Londres · ibis London Earls Court",
         locations: [
           {
@@ -171,16 +171,24 @@ export const trip: Country[] = [
             lat: 51.5089,
             lng: -0.1283,
             time: "3:15 PM",
-            duration: "2h",
+            duration: "1h15",
             notes: "Trafalgar Square. Van Gogh Sunflowers, Da Vinci, Monet, Turner. GRATIS.",
+          },
+          {
+            name: "Vivienne Westwood (Conduit Street)",
+            lat: 51.5118,
+            lng: -0.1422,
+            time: "4:45 PM",
+            duration: "1h",
+            notes: "Dos tiendas en la misma calle: 44 Conduit St (mujer y accesorios) y 18 Conduit St (hombre y accesorios). ~15 min caminando desde la National Gallery. Lunes normal abre 10 AM-6 PM; el 3 may es feriado: confirmar horario antes al +44 20 7439 1109. Oxford Street queda a ~5 min si sobra tiempo.",
           },
           {
             name: "Trafalgar Square",
             lat: 51.5081,
             lng: -0.1281,
-            time: "5:15 PM",
-            duration: "30 min",
-            notes: "Nelson's Column, leones de Landseer. Caminata hacia Piccadilly y Oxford Street de paso.",
+            time: "6:10 PM",
+            duration: "15 min",
+            notes: "Nelson's Column, leones de Landseer. De paso hacia el pub.",
           },
           {
             name: "Sherlock Holmes Pub",
