@@ -73,7 +73,7 @@ export const budgets: CountryBudget[] = [
       {
         label: "Tour día Stonehenge + Bath + Stratford-upon-Avon",
         amount: 331.2,
-        detail: "RESERVADO: $331.20 USD por los 2 (Premium Tours vía Tripadvisor), se cobra el 3 may 2027. Cancelación gratis antes de esa fecha. No incluye comida, propinas ni entrada a los Roman Baths.",
+        detail: "RESERVADO: $331.20 USD por los 2 (Premium Tours vía Tripadvisor), se cobra el 3 may 2027. Cancelación gratis antes de esa fecha. Incluye la entrada a Stonehenge. No incluye comida, propinas ni entrada a los Roman Baths.",
         status: "reservado",
       },
       {

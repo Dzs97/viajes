@@ -294,7 +294,7 @@ export const trip: Country[] = [
             lng: -1.8262,
             time: "10:00 AM",
             duration: "1.5h",
-            notes: "Hora aproximada. Círculo prehistórico (2500 AC) con audioguía. No se tocan las piedras.",
+            notes: "Hora aproximada. Entrada incluida en el tour. Círculo prehistórico (2500 AC) con audioguía. No se tocan las piedras.",
           },
           {
             name: "Bath",

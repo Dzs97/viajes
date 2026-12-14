@@ -288,7 +288,7 @@ export const bookings: Booking[] = [
     url: "https://www.tripadvisor.com/AttractionProductReview-g186338-d11447352-England_in_One_Day_Stonehenge_Bath_the_Cotswolds_and_Stratford_upon_Avon_Day_Trip_.html",
     linkLabel: "Tripadvisor",
     notes:
-      "RESERVADO, aún no pagado: Tripadvisor cobra en automático el 3 may 2027. Cancelación gratis antes de esa fecha. Salida 7:45 AM de Victoria Coach Station, Gate 19 (abordan 7:30). Termina en Gloucester Road Station. Los Cotswolds se ven desde el autobús; no entra a los Roman Baths. Confirmar que la opción incluya la entrada a Stonehenge.",
+      "RESERVADO, aún no pagado: Tripadvisor cobra en automático el 3 may 2027. Cancelación gratis antes de esa fecha. Salida 7:45 AM de Victoria Coach Station, Gate 19 (abordan 7:30). Termina en Gloucester Road Station. Los Cotswolds se ven desde el autobús; no entra a los Roman Baths. Incluye la entrada a Stonehenge.",
     status: "reservado",
   },
   {
