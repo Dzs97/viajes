@@ -32,9 +32,10 @@ export const basics: BasicItem[] = [
     category: "calzado",
     description:
       "Tenis de trail impermeables (GORE-TEX), un par para cada quien. Para Seven Sisters, Cliffs of Moher, Glencoe, Old Man of Storr y días de lluvia en ciudad.",
+    priceUSD: 422,
     status: "comprado",
     forUser: "ambos",
-    notes: "Comprados en dic 2026. Usarlos antes del viaje para domarlos, idealmente con una caminata larga.",
+    notes: "Comprados en dic 2026 en EE.UU.: $8,400 MXN por los 2 pares (~$422 USD a 19.91). Usarlos antes del viaje para domarlos, idealmente con una caminata larga.",
   },
   {
     name: "On Cloud (ya los tenemos)",
